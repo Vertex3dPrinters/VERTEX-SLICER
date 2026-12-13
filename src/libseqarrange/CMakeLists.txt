@@ -1,5 +1,11 @@
-find_package(Z3 REQUIRED)
-slic3r_remap_configs("z3::libz3" RelWithDebInfo Release)
+if (VERTEX_UBUNTU_PACKAGING)
+    find_package(PkgConfig REQUIRED)
+    pkg_check_modules(VERTEX_Z3 REQUIRED IMPORTED_TARGET z3)
+    add_library(z3::libz3 ALIAS PkgConfig::VERTEX_Z3)
+else ()
+    find_package(Z3 REQUIRED)
+    slic3r_remap_configs("z3::libz3" RelWithDebInfo Release)
+endif ()
 
 
 

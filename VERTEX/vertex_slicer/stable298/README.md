@@ -2,18 +2,27 @@
 
 Versión estable de VERTEX sobre PrusaSlicer `version_2.9.8` (`9d6d12461f0ac466fa3f923a266a6ba818ef464a`). Los perfiles para XL y L proceden del catálogo estable de VERTEX. No cambia la calibración de la impresora. La versión 3 sigue siendo un producto de prueba independiente.
 
-## Compilación en el servidor de compilación
+## Compilación desde el repositorio
 
-Las rutas de herramientas y de trabajo para Ninja y Visual Studio 2022 se definen en `comp298.py`. Se necesita Git en PATH. Desde el árbol del proyecto, preparar en D:/Servidor/Temp/VERTEX/n298 una copia limpia de la etiqueta en s, el ZIP oficial de Windows sin modificar y las carpetas nuevas d y b. El empaquetador verifica el commit y el SHA-256 del ZIP. Aplicar `brand_source.py` y `build_catalog.py` de la carpeta superior a s una vez. Si se usa la fuente ya adaptada del archivo de distribución, se pueden copiar sus archivos sobre la etiqueta correcta y omitir la adaptación.
+El código nativo se configura con el `CMakeLists.txt` de la raíz. Los perfiles
+del laminador están en `resources/profiles` y el visor USB está en `VERTEX/visor3d`.
 
-Desde esta carpeta, con Python 3.13 y las herramientas del servidor, ejecutar en orden
+### Windows x64
 
-1. `python reuse298.py` para reutilizar las bibliotecas OCCT y Z3 de la caché local verificada. Si no existe esa caché, quitar la opción PACKAGE_EXCLUDES de comp298.py para compilar ambas dependencias.
-2. Ejecutar python comp298.py deps core, compilar el objetivo avrdude-slic3r en el mismo árbol Ninja y ejecutar python native_icons.py.
-3. `python ../test_packaged_viewer.py ../../perfiles_prusaslicer/instalador/dist/viewer.zip`
-4. `python package298.py launcher resources archive pack checksums`
+Desde la raíz, ejecuta `python VERTEX/vertex_slicer/stable298/comp298.py deps core`
+con Python 3.13 y Visual Studio 2022 Build Tools. El directorio predeterminado
+de compilación es `build-windows`. Puedes fijar `VERTEX_SLICER_BUILD_ROOT` para
+usar otro directorio y `VERTEX_SLICER_DEPS_PREFIX` para reutilizar un prefijo
+verificado. Cuando uses un prefijo existente, ejecuta el paso `core`.
 
-Se reutilizan los paquetes de recursos de perfiles y del visor del directorio instalador/dist. El lanzador se compila con esos dos recursos y el instalador con Setup298.cs. No se debe reutilizar una carpeta de salida publicada.
+El paso `deps` compila las dependencias del checkout. En el árbol interno
+histórico del servidor, `reuse298.py` sigue admitiendo la caché antigua de
+OCCT y Z3.
+
+Para empaquetar, coloca el ZIP oficial de PrusaSlicer 2.9.8 en el directorio
+de compilación y compila el objetivo `avrdude-slic3r` del mismo árbol Ninja.
+Desde esta carpeta ejecuta `python native_icons.py` y luego
+`python package298.py launcher resources archive pack checksums`.
 
 ## Validación antes de instalar
 
@@ -46,9 +55,12 @@ impresora. Se identifican puertos ttyACM y ttyUSB en Linux y dispositivos cu
 en macOS.
 
 Los scripts build_linux2986.sh y package_linux2986.sh están preparados para
-un contenedor Ubuntu 24.04 x64 en el servidor. El primero usa el catálogo
-y las fuentes de la distribución fijada. El segundo añade el visor y
-comprueba las dependencias de los binarios al crear el .deb.
+un contenedor Ubuntu 24.04 x64 en el servidor. Desde la raíz del checkout, ejecuta
+`bash VERTEX/vertex_slicer/stable298/build_linux2986.sh` dentro del entorno
+de compilación Ubuntu. El script configura CMake desde la raíz, usa el
+catálogo del checkout y genera el paquete en `/work`. Puedes fijar
+`VERTEX_SLICER_BUILD_ROOT` y `VERTEX_SLICER_OUTPUT_DIR` para elegir las
+carpetas de trabajo y salida.
 
 En macOS, usa la compilación nativa del árbol adaptado y un intérprete
 Python 3 de la misma arquitectura que pueda funcionar dentro de la aplicación.

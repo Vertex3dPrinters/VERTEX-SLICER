@@ -1,7 +1,11 @@
 """Prepare the pinned PrusaSlicer source archive for a native macOS build."""
+import os
 from pathlib import Path
 
-deps = Path('source/PrusaSlicer/deps')
+root = Path(os.environ.get('VERTEX_SLICER_SOURCE', Path(__file__).resolve().parents[3]))
+deps = root / 'deps'
+if not (deps / 'CMakeLists.txt').is_file():
+    raise FileNotFoundError(f'Native dependency recipes not found in {deps}')
 for patch in deps.rglob('*.patch'):
     contents = patch.read_bytes()
     if b'\r\n' in contents:

@@ -19,7 +19,11 @@ include(GenerateExportHeader)
 
 generate_export_header(OCCTWrapper)
 
-find_package(OpenCASCADE 7.6.1 REQUIRED)
+if (VERTEX_UBUNTU_PACKAGING)
+    find_package(OpenCASCADE 7.6.3 REQUIRED)
+else ()
+    find_package(OpenCASCADE 7.6.1 REQUIRED)
+endif ()
 
 set(OCCT_LIBS
     TKXDESTEP

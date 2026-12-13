@@ -5,14 +5,16 @@ Use a native Apple Silicon or Intel Mac with Xcode and Homebrew. Install
 the bin folders for gettext, autoconf, automake, libtool and texinfo and
 the `libexec/gnubin` folder for libtool to PATH.
 
-Extract this ZIP into a folder named `source` under a fresh build directory.
-Run the following commands from that build directory.
+Clone the repository into a writable directory. Run the following commands
+from a fresh build directory outside the checkout. Set the checkout path in
+`recipe`. CMake uses the checkout root and writes native build files in the
+current directory.
 
 ```bash
 export ARCH="$(uname -m)"
 export BUILD_JOBS=2
 export CMAKE_POLICY_VERSION_MINIMUM=3.5
-recipe="$PWD/source/VERTEX/vertex_slicer/stable298"
+recipe="/path/to/VERTEX-SLICER/VERTEX/vertex_slicer/stable298"
 python3 "$recipe/prepare-macos.py"
 bash "$recipe/macos-build.sh" deps
 bash "$recipe/macos-build.sh" compile

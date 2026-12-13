@@ -24,7 +24,7 @@ La publicación incluye el código fuente y un archivo SHA-256 para verificar la
 
 ### Código fuente y firmware
 
-El [motor y la interfaz del laminador](PrusaSlicer/) conservan los créditos de PrusaSlicer. Las [herramientas de empaquetado](VERTEX/vertex_slicer/stable298/) y el [código del visor](VERTEX/visor3d/) están en `VERTEX/`. Consulta las [instrucciones de compilación](VERTEX/vertex_slicer/stable298/README.md) y la [guía de macOS](VERTEX/vertex_slicer/stable298/MACOS.md).
+El [código del laminador](src/), los [recursos](resources/) y las [dependencias](deps/) están en la raíz y se compilan desde [CMakeLists.txt](CMakeLists.txt). Se conservan los [créditos de PrusaSlicer](README-PrusaSlicer.md). Las [herramientas de empaquetado](VERTEX/vertex_slicer/stable298/) y el [código del visor](VERTEX/visor3d/) están en `VERTEX/`. Consulta las [instrucciones de compilación](VERTEX/vertex_slicer/stable298/README.md) y la [guía de macOS](VERTEX/vertex_slicer/stable298/MACOS.md).
 
 Las actualizaciones por USB se consultan desde **Buscar actualizaciones de firmware**. Los archivos para la impresora se publican en las [versiones de firmware de VERTEX](https://github.com/Vertex3dPrinters/VERTEX-XL-L-Firmware/releases).
 
@@ -54,7 +54,7 @@ The release includes the source code and a SHA-256 file for verifying downloads.
 
 ### Source code and firmware
 
-The [slicer engine and interface](PrusaSlicer/) retain the PrusaSlicer credits. The [packaging tools](VERTEX/vertex_slicer/stable298/) and [viewer source](VERTEX/visor3d/) are under `VERTEX/`. See the [build instructions](VERTEX/vertex_slicer/stable298/README.md) and the [macOS build guide](VERTEX/vertex_slicer/stable298/MACOS.md).
+The [slicer source](src/), [resources](resources/) and [dependencies](deps/) are at the repository root and build from [CMakeLists.txt](CMakeLists.txt). The [PrusaSlicer credits](README-PrusaSlicer.md) are preserved. The [packaging tools](VERTEX/vertex_slicer/stable298/) and [viewer source](VERTEX/visor3d/) are under `VERTEX/`. See the [build instructions](VERTEX/vertex_slicer/stable298/README.md) and the [macOS build guide](VERTEX/vertex_slicer/stable298/MACOS.md).
 
 Choose **Check for firmware updates** to check for USB updates. Printer firmware files are available in the [VERTEX firmware releases](https://github.com/Vertex3dPrinters/VERTEX-XL-L-Firmware/releases).
 

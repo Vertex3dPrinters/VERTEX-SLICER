@@ -12,7 +12,7 @@ import time
 from urllib.request import urlopen
 
 image = Path(sys.argv[1]).resolve(strict=True)
-root = Path.cwd() / 'source'
+root = Path(os.environ.get('VERTEX_SLICER_SOURCE', Path(__file__).resolve().parents[3]))
 sample = root / 'VERTEX/visor3d/manual/prueba-laminador.stl'
 with tempfile.TemporaryDirectory(prefix='vertex-macos-') as name:
     folder = Path(name)

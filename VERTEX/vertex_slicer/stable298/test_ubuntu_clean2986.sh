@@ -35,7 +35,7 @@ with urlopen(host+'/api/locale') as response:
     assert json.load(response)=={'language':'pl_PL'}
 print('PASS clean Ubuntu install, native executable and offline USB viewer.')
 PY
-bash /recipe/test_linux_gcode2986.sh /opt/vertex-slicer
+bash "$(dirname "$0")/test_linux_gcode2986.sh" /opt/vertex-slicer
 kill "$viewer"
 wait "$viewer" || true
 trap - EXIT

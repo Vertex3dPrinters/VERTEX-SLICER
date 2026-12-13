@@ -8,7 +8,7 @@ version='2.9.8.6'
 official=base/'PrusaSlicer-2.9.8.zip'
 digest='225b91c988d06b0d6a41baf3bbe213dd6c0b6d4d3513f2f693d564207d080246'
 commit='9d6d12461f0ac466fa3f923a266a6ba818ef464a'
-dist=vertex/'dist'
+dist=base/'dist' if public_checkout else vertex/'dist'
 stage=dist/('VERTEX-SLICER-'+version)
 runtime=stage/'PrusaSlicer'
 payload=dist/f'distribution-{version}.zip'
@@ -29,8 +29,9 @@ def compile_cs(target,resources,code):
 def bundle_viewer():
     # Keep the existing embeddable Python and 3D assets. Replace tracked runtime sources only.
     old=i/'dist/viewer.zip'
+    viewer=base/'viewer.zip' if public_checkout else old
     avr=build/'bundled_deps/avrdude/avrdude-slic3r.exe'
-    with zipfile.ZipFile(old) as z, zipfile.ZipFile(old.with_suffix('.tmp'),'w',compression=zipfile.ZIP_DEFLATED) as out:
+    with zipfile.ZipFile(old) as z, zipfile.ZipFile(viewer.with_suffix('.tmp'),'w',compression=zipfile.ZIP_DEFLATED) as out:
         for entry in z.namelist():
             if entry in ('programmer.sha256','avrdude-slic3r.exe','visor3d/firmware_update.py','visor3d/firmware.js','visor3d/locale.js','visor3d/locale_strings.js'):continue
             if entry.startswith('visor3d/') and '/node_modules/' not in entry:
@@ -39,8 +40,9 @@ def bundle_viewer():
         for name in ('firmware_update.py','firmware.js','locale.js','locale_strings.js'):out.write(workspace/'visor3d'/name,'visor3d/'+name)
         out.write(avr,avr.name)
         out.writestr('programmer.sha256',sha(avr))
-    with zipfile.ZipFile(old.with_suffix('.tmp')) as z:assert not z.testzip()
-    old.with_suffix('.tmp').replace(old)
+    with zipfile.ZipFile(viewer.with_suffix('.tmp')) as z:assert not z.testzip()
+    viewer.with_suffix('.tmp').replace(viewer)
+    return viewer
 def public_profiles():
     import re
     target=base/('profiles-'+version+'.zip')
@@ -53,9 +55,8 @@ def public_profiles():
             out.writestr(entry,data)
     return target
 def launcher():
-    bundle_viewer()
-    stage.mkdir(exist_ok=True)
-    viewer=i/'dist/viewer.zip'
+    viewer=bundle_viewer()
+    stage.mkdir(exist_ok=True,parents=True)
     with zipfile.ZipFile(viewer) as z:
         assert not z.testzip()
         for name in z.namelist():
@@ -66,7 +67,11 @@ def launcher():
     compile_cs(stage/'VERTEX-SLICER.exe',{'profiles.zip':public_profiles(),'viewer.zip':viewer},[i/f'{c}.cs' for c in ('Installer','DesktopViewer','Launcher','VertexDistribution')]+[here/'WindowsTaskbar.cs'])
 def resources():
     assert sha(official)==digest
-    assert subprocess.check_output(['git','-C',src,'rev-parse','HEAD'],text=True).strip()==commit
+    if public_checkout:
+        assert json.loads((src/'VERTEX-BRANDING.json').read_text(encoding='utf-8'))['brand']=='VERTEX SLICER'
+        assert '2.9.8' in (src/'version.inc').read_text(encoding='utf-8')
+    else:
+        assert subprocess.check_output(['git','-C',src,'rev-parse','HEAD'],text=True).strip()==commit
     runtime.mkdir(exist_ok=True,parents=True)
     with zipfile.ZipFile(official) as z:
         for info in z.infolist():
@@ -87,6 +92,12 @@ def resources():
     (stage/'samples').mkdir(exist_ok=True)
     shutil.copyfile(workspace/'visor3d/manual/prueba-laminador.stl',stage/'samples/prueba-laminador.stl')
 def archive():
+    if public_checkout:
+        if sources.exists():
+            raise FileExistsError(sources)
+        dist.mkdir(parents=True,exist_ok=True)
+        subprocess.run(['git','-C',src,'archive','--format=zip','--output='+str(sources),'HEAD'],check=True)
+        return
     subprocess.run([sys.executable,vertex/'source_archive.py',src,vertex,sources],check=True)
     with zipfile.ZipFile(sources,'a',compression=zipfile.ZIP_DEFLATED) as z:
         for f in ('comp298.py','reuse298.py','package298.py','Setup298.cs','Uninstall298.cs','InstalledApp.cs','WindowsTaskbar.cs','validate298.py','README.md','badge.cjs','native_icons.py','materials.json','package_posix.py','vertex-viewer.sh','build_linux2986.sh','package_linux2986.sh','test_linux_gcode2986.sh','validate_linux2986.sh','test_ubuntu_clean2986.sh','package_macos.sh'):

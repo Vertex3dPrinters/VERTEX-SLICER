@@ -1,10 +1,11 @@
 #!/bin/bash
 set -euo pipefail
 
-src="$PWD/source/PrusaSlicer"
+recipe="$(cd "$(dirname "$0")" && pwd -P)"
+src="$(cd "${VERTEX_SLICER_SOURCE:-$recipe/../../..}" && pwd -P)"
 prefix="$PWD/deps-prefix"
 build="$PWD/build"
-recipe="$PWD/source/VERTEX/vertex_slicer/stable298"
+test -f "$src/CMakeLists.txt"
 sdk="$(xcrun --sdk macosx --show-sdk-path)"
 export MACOSX_DEPLOYMENT_TARGET=13.0
 test "$(uname -m)" = "$ARCH"

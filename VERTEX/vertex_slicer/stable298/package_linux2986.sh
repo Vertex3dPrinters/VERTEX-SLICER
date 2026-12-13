@@ -1,7 +1,9 @@
 #!/bin/bash
 set -euo pipefail
 
-root=/build/linux2986
+recipe="$(cd "$(dirname "$0")" && pwd -P)"
+src="$(cd "${VERTEX_SLICER_SOURCE:-$recipe/../../..}" && pwd -P)"
+root="${VERTEX_SLICER_BUILD_ROOT:-/build/linux2986}"
 pkg="$root/package"
 prefix="$pkg/opt/vertex-slicer"
 bin="$prefix/bin"
@@ -9,10 +11,8 @@ mkdir -p "$pkg/DEBIAN" "$pkg/usr/bin" "$pkg/usr/share/applications" "$pkg/usr/sh
 # With SLIC3R_FHS disabled the packaged native binary looks up its own resources.
 [ -d "$prefix/resources/profiles/Vertex" ]
 [ -x "$bin/prusa-slicer" ]
-vendor=/tmp/vertex-viewer.zip
-[ -f "$vendor" ]
 if [ -d "$bin/vertex-runtime" ]; then mv -- "$bin/vertex-runtime" "$(mktemp -d "$root/previous-runtime.XXXXXXXX")"; fi
-python3 /recipe/package_posix.py "$bin" "$root/build/bundled_deps/avrdude/avrdude-slic3r" --vendor-zip "$vendor"
+python3 "$recipe/package_posix.py" "$bin" "$root/build/bundled_deps/avrdude/avrdude-slic3r"
 rm -f -- "$bin/avrdude-slic3r"
 install -m 644 "$prefix/resources/icons/PrusaSlicer_192px.png" "$pkg/usr/share/icons/hicolor/192x192/apps/org.vertex3d.slicer.png"
 cat > "$pkg/usr/bin/vertex-slicer" <<'SH'
@@ -57,10 +57,12 @@ Depends: python3, ca-certificates, $link_deps
 Description: VERTEX SLICER for VERTEX L and XL
  Native slicer with the VERTEX profile catalog, the live viewer and USB firmware updates.
 DEBIAN
-install -Dm644 "$root/PrusaSlicer/LICENSE" "$pkg/usr/share/doc/vertex-slicer/copyright"
-output="/work/VERTEX-SLICER-2.9.8.6-Ubuntu-24.04-amd64.deb"
+install -Dm644 "$src/LICENSE" "$pkg/usr/share/doc/vertex-slicer/copyright"
+out_dir="${VERTEX_SLICER_OUTPUT_DIR:-/work}"
+mkdir -p "$out_dir"
+output="$out_dir/VERTEX-SLICER-2.9.8.6-Ubuntu-24.04-amd64.deb"
 [ ! -e "$output" ]
 dpkg-deb --root-owner-group --build "$pkg" "$output"
 dpkg-deb --info "$output"
 
-bash /recipe/validate_linux2986.sh
+VERTEX_SLICER_SOURCE="$src" VERTEX_SLICER_BUILD_ROOT="$root" bash "$recipe/validate_linux2986.sh" "$output"

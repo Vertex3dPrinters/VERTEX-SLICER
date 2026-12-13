@@ -1,14 +1,15 @@
 #!/bin/bash
 set -euo pipefail
 
-root=/build/linux2986
+recipe="$(cd "$(dirname "$0")" && pwd -P)"
+src="$(cd "${VERTEX_SLICER_SOURCE:-$recipe/../../..}" && pwd -P)"
+root="${VERTEX_SLICER_BUILD_ROOT:-/build/linux2986}"
 pkg="$root/package"
 prefix="${1:-$pkg/opt/vertex-slicer}"
-python3 - "$prefix" <<'PY'
+python3 - "$prefix" "$src/VERTEX/visor3d/manual/prueba-laminador.stl" <<'PY'
 from configparser import ConfigParser
 from pathlib import Path
 from tempfile import TemporaryDirectory
-from zipfile import ZipFile
 from subprocess import run
 from os import environ
 import sys
@@ -18,9 +19,7 @@ p.optionxform=str
 p.read(prefix/'resources/profiles/Vertex.ini',encoding='utf-8-sig')
 with TemporaryDirectory(prefix='vertex-linux-test-') as tmp:
     path=Path(tmp)
-    sample=path/'test.stl'
-    with ZipFile('/release/VERTEX-SLICER-Source-2.9.8.5.zip') as archive:
-        sample.write_bytes(archive.read('VERTEX/visor3d/manual/prueba-laminador.stl'))
+    sample=Path(sys.argv[2]).resolve(strict=True)
     cases=0
     for model in ('XL','L'):
         for nozzle in ('0.25','0.4','0.6','0.8'):

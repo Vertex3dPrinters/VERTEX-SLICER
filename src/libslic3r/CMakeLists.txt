@@ -589,6 +589,10 @@ add_library(libslic3r_cgal STATIC
     SLA/SupportIslands/VoronoiDiagramCGAL.hpp SLA/SupportIslands/VoronoiDiagramCGAL.cpp
 )
 target_include_directories(libslic3r_cgal PRIVATE ${CMAKE_CURRENT_BINARY_DIR})
+if (VERTEX_UBUNTU_PACKAGING)
+    set(VERTEX_UBUNTU_DEPS_INCLUDE "" CACHE PATH "Headers installed by the VERTEX Ubuntu dependency build")
+    target_include_directories(libslic3r_cgal PRIVATE "${VERTEX_UBUNTU_DEPS_INCLUDE}")
+endif ()
 target_include_directories(libslic3r_cgal PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/..)
 
 # Reset compile options of libslic3r_cgal. Despite it being linked privately, CGAL options

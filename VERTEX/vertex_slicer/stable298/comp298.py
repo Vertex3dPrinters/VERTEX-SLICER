@@ -3,12 +3,15 @@ import os,subprocess,sys,shutil,time
 from pathlib import Path
 here=Path(__file__).resolve().parent
 vs=Path('D:/Servidor/Tools/VS2022BuildTools')
-base=Path('D:/Servidor/Temp/VERTEX/n298')
-src=base/'s'
-deps=base/'d'
-build=base/'b'
-prefix=deps/'destdir/usr/local'
-logs=Path('D:/Servidor/Logs/VERTEX')
+project = here.parents[2]
+public_checkout = (project / 'CMakeLists.txt').is_file()
+default_base = project / 'build-windows' if public_checkout else Path('D:/Servidor/Temp/VERTEX/n298')
+base = Path(os.environ.get('VERTEX_SLICER_BUILD_ROOT', default_base)).resolve()
+src = Path(os.environ.get('VERTEX_SLICER_SOURCE', project if public_checkout else base / 's')).resolve()
+deps = base / 'd'
+build = base / 'b'
+prefix = Path(os.environ.get('VERTEX_SLICER_DEPS_PREFIX', deps / 'destdir/usr/local')).resolve()
+logs = Path(os.environ.get('VERTEX_SLICER_LOG_DIR', base / 'logs' if public_checkout else 'D:/Servidor/Logs/VERTEX'))
 cm=vs/'Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/cmake.exe'
 ninja=cm.parents[2]/'Ninja'
 def env():
@@ -28,6 +31,7 @@ def run(name,*cmd):
     with (logs/('n298-'+name+'.txt')).open('wb') as out:
         subprocess.run(cmd,stdout=out,stderr=subprocess.STDOUT,check=True)
 def main():
+    logs.mkdir(parents=True, exist_ok=True)
     env()
     if 'deps' in sys.argv:
         old=base.parent/'n15/d/downloads'
@@ -36,7 +40,8 @@ def main():
             if (src/'deps'/('+'+f.parent.name)).exists() and f.is_file() and not dst.exists() and f.parent.name not in ['OCCT','z3','Boost','wxWidgets','OpenVDB']:
                 dst.parent.mkdir(exist_ok=True,parents=True)
                 shutil.copyfile(f,dst)
-        run('deps-config',cm,'-S',src/'deps','-B',deps,'-G','Ninja','-DCMAKE_BUILD_TYPE=Release','-DDEP_DEBUG=OFF','-DDEP_MAX_THREADS=4','-DPrusaSlicer_deps_PACKAGE_EXCLUDES=OCCT|z3','-DDEP_wxWidgets_MAX_THREADS=7','-DPrusaSlicer_deps_DEP_INSTALL_PREFIX='+prefix.as_posix())
+        legacy_excludes = [] if public_checkout else ['-DPrusaSlicer_deps_PACKAGE_EXCLUDES=OCCT|z3']
+        run('deps-config',cm,'-S',src/'deps','-B',deps,'-G','Ninja','-DCMAKE_BUILD_TYPE=Release','-DDEP_DEBUG=OFF','-DDEP_MAX_THREADS=4',*legacy_excludes,'-DDEP_wxWidgets_MAX_THREADS=7','-DPrusaSlicer_deps_DEP_INSTALL_PREFIX='+prefix.as_posix())
         run('deps',cm,'--build',deps,'--parallel','3','--','-k','6')
     if 'core' in sys.argv:
         sdk=Path(os.environ['WindowsSdkDir'])
