@@ -1,0 +1,161 @@
+{
+  "nozzle_tip_cad": [
+    -150.51434326171875,
+    -172.6697998046875,
+    19.287702560424805
+  ],
+  "probe_tip_cad": [
+    -127.51433563232422,
+    -167.66980743408203,
+    20.487701416015625
+  ],
+  "probe_offset_cad_mm": [
+    23.00000762939453,
+    4.999992370605469,
+    1.1999988555908203
+  ],
+  "bed_origin_cad": [
+    -149.79291910615322,
+    -319.21266078985593,
+    -268.63392010641803
+  ],
+  "bed_top_z": -268.63392010641803,
+  "export_position": {
+    "x": -0.7214241555655292,
+    "y": 146.54286098516843,
+    "z": 287.92162266684284
+  },
+  "print_area": [
+    297,
+    298,
+    425
+  ],
+  "candidate_limits": {
+    "X": [
+      0,
+      297
+    ],
+    "Y": [
+      -13.4,
+      298
+    ],
+    "Z": [
+      0.15,
+      425
+    ]
+  },
+  "machine_to_world": {
+    "matrix": [
+      [
+        1.0,
+        0.004791666666666661
+      ],
+      [
+        -0.006625,
+        0.9999583333333334
+      ]
+    ],
+    "inverse": [
+      [
+        0.9999682548933624,
+        -0.0047917142094560826
+      ],
+      [
+        0.00662506573307407,
+        1.0000099219734444
+      ]
+    ],
+    "offset": [
+      -0.8837499999999983,
+      -0.620000000000001
+    ],
+    "z_offset": 0.0,
+    "fourth_point_residual_mm": [
+      5.684341886080802e-14,
+      0.009999999999934062
+    ]
+  },
+  "verified_range": {},
+  "travel_validation_stopped": true,
+  "bed_reference_centres_cad": [
+    [
+      112.29835559999911,
+      -40.4602866,
+      -269.1339199089906
+    ],
+    [
+      -112.24988660000088,
+      -40.4652212,
+      -269.1339199089907
+    ],
+    [
+      -112.31786290000088,
+      -295.16485409999996,
+      -269.1339199089907
+    ],
+    [
+      112.29776019999912,
+      -295.1602866,
+      -269.1339199089906
+    ]
+  ],
+  "installed_nozzle_references": [
+    [
+      14.5,
+      19.100000381469727
+    ],
+    [
+      239.10000610351562,
+      19.100000381469727
+    ],
+    [
+      239.10000610351562,
+      273.70001220703125
+    ],
+    [
+      14.5,
+      273.70001220703125
+    ]
+  ],
+  "source_sha256": "6634f4a7a9c1014429c5d212528d3fabb43f533ad79570fb93ead58270e09f3f",
+  "registration_status": "Derived from actual XL CAD and installed firmware; physical registration pending",
+  "missing_extruder": false,
+  "standard_extruder_reference": false,
+  "pose_registered": true,
+  "physical_registration_verified": false,
+  "probe_offset_matches_historical_xl": true,
+  "note": "Only owner XL geometry. Nozzle is the lowest E3D V6 plane; physical registration is pending.",
+  "kinematic_z_offset_mm": 1.9375,
+  "z_stop_registration": {
+    "source_sha256": "6634f4a7a9c1014429c5d212528d3fabb43f533ad79570fb93ead58270e09f3f",
+    "firmware_upper_stop_z": 437.0,
+    "cad_upper_stop_z": 438.9375,
+    "offset_mm": 1.9375,
+    "source": "Upper stop observed during M45 Z; installed binary loads 437.0 at flash 0x1e1f6; CAD bearing/bracket contact",
+    "limitation": "Z translation from an observed stop and nominal CAD. Not independent nozzle/steel metrology; XY registration remains provisional."
+  },
+  "lcd_surface_cad": {
+    "center": [
+      -92.494025,
+      -461.01987499999996,
+      -309.1567939838486
+    ],
+    "size": [
+      74.14531,
+      25.90003
+    ],
+    "rotation_x": 0.5235987755982988,
+    "source_mesh": 14,
+    "offset_mm": 0.04,
+    "basis": "Four corners verified against this revision within 0.003 mm; housing bounds collected by component path",
+    "source_sha256": "6634f4a7a9c1014429c5d212528d3fabb43f533ad79570fb93ead58270e09f3f",
+    "view_bounds": [
+      -154.7940216064453,
+      -483.5105285644531,
+      -331.887451171875,
+      -4.794022560119629,
+      -426.0009460449219,
+      -297.2698669433594
+    ]
+  }
+}

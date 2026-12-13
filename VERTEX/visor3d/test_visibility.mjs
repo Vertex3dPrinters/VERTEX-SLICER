@@ -1,0 +1,30 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import vm from 'node:vm';
+import * as THREE from 'three';
+import {variantGeometry} from './mechanisms.js';
+const source=fs.readFileSync(new URL('./app.js',import.meta.url),'utf8');
+const meta=JSON.parse(fs.readFileSync(new URL('./assets/model.json',import.meta.url),'utf8'));
+const classify=vm.runInNewContext(source.slice(source.indexOf('function classify('),source.indexOf('function makeGeometry('))+'classify');
+const batches=new Map(),groups=Object.fromEntries(['static','bed','gantry','toolhead'].map(k=>[k,new THREE.Group()]));
+vm.runInNewContext(source.slice(source.indexOf('  for (const mesh of meta.meshes)'),source.indexOf('  for (const batch of batches.values())')),
+ {meta,batches,groups,selectedPrinter:'XL',variantGeometry,mechanisms:{addBelt(){}},alignment:{},counts:{static:0,bed:0,gantry:0,toolhead:0},classify,makeV6NozzleGeometry:()=>meta.meshes.find(m=>m.path.some(p=>/E3D V6/.test(p)) && m.bounds[5]-m.bounds[2]<5),makeGeometry:m=>m,binary:null});
+const nozzleBatches=[...batches.values()].filter(b=>b.nozzle);assert.equal(nozzleBatches.length,1);assert.equal(nozzleBatches[0].geometries.length,1);
+const retained=[...batches.values()].filter(b=>b.keepOpaque).flatMap(b=>b.geometries);
+assert.equal(retained.filter(m=>!m.assembly_detail && m.path.some(p=>p.startsWith('MGN12C1R300')) && m.bounds[4]-m.bounds[1]>400).length,2);
+assert.ok(retained.some(m=>m.path.includes('Y MOTOR HOLDER')));
+assert.ok(retained.some(m=>m.path.includes('Y LINEAR RODS HOLDERS')));
+const nozzle=new THREE.Object3D(),body=new THREE.Object3D();nozzle.userData.isNozzle=true;groups.toolhead.add(nozzle,body);
+const rail=new THREE.Mesh(undefined,new THREE.MeshBasicMaterial()),frame=new THREE.Mesh(undefined,new THREE.MeshBasicMaterial());rail.userData.keepOpaque=true;groups.static.add(rail,frame);
+const label=new THREE.Mesh(undefined,new THREE.MeshBasicMaterial({transparent:true,depthWrite:false}));label.userData.alphaOverlay=true;groups.static.add(label);
+const checks=Object.fromEntries(['show-bed','show-gantry','show-toolhead','show-filament'].map(k=>[k,{checked:true}]));
+checks['only-nozzle']={checked:true};checks['dim-frame']={checked:true};checks['show-volume']={checked:false};
+const cable={parent:groups.toolhead,mesh:new THREE.Object3D()};
+const update=vm.runInNewContext(source.slice(source.indexOf('function updateGroups()'),source.indexOf('function setView('))+'updateGroups',
+ {modelReady:true,groups,$:id=>checks[id],volume:new THREE.Object3D(),filament:null,cableHarness:{cables:[cable]}});
+update();assert.equal(groups.gantry.visible,false);assert.equal(body.visible,false);assert.equal(nozzle.visible,true);assert.equal(cable.mesh.visible,false);assert.equal(rail.material.opacity,1);assert.equal(frame.material.opacity,.22);
+checks['only-nozzle'].checked=false;update();assert.equal(groups.gantry.visible,true);assert.equal(body.visible,true);assert.equal(cable.mesh.visible,true);
+checks['show-toolhead'].checked=false;update();assert.equal(groups.toolhead.visible,false);
+checks['only-nozzle'].checked=true;update();assert.equal(groups.toolhead.visible,true);assert.equal(nozzle.visible,true);assert.equal(body.visible,false);
+checks['dim-frame'].checked=false;update();assert.equal(label.material.transparent,true);assert.equal(label.material.depthWrite,false);
+console.log('Nozzle isolation, sleeve hiding and opaque Y plastics/rails during frame dimming verified.');

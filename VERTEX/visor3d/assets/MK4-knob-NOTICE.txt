@@ -1,0 +1,4 @@
+xlcd-knob-R2.stl — Prusa Research
+Source: https://www.printables.com/model/451501-mk4mk39-printable-parts/files
+License: GNU General Public License version 2.0
+Original STL preserved; the viewer positions and rotates the mesh to the VERTEX LCD encoder.

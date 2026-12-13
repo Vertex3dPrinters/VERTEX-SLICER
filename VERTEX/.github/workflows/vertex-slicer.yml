@@ -1,0 +1,70 @@
+name: VERTEX SLICER candidate
+on:
+  workflow_dispatch:
+    inputs:
+      upstream_tag:
+        description: Stable PrusaSlicer tag (blank uses latest stable)
+        required: false
+        default: ''
+      revision:
+        description: VERTEX revision
+        default: '1'
+  schedule:
+    - cron: '0 8 * * 1'
+permissions:
+  contents: read
+concurrency:
+  group: vertex-slicer-candidate
+  cancel-in-progress: false
+jobs:
+  candidate:
+    runs-on: windows-2022
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-python@v7.1.0
+        with:
+          python-version: '3.13'
+      - name: Resolve stable upstream
+        shell: pwsh
+        env:
+          REQUESTED_TAG: ${{ inputs.upstream_tag }}
+          REQUESTED_REVISION: ${{ inputs.revision }}
+        run: |
+          $tag=$env:REQUESTED_TAG
+          if(!$tag){$release=Invoke-RestMethod https://api.github.com/repos/prusa3d/PrusaSlicer/releases/latest;$tag=$release.tag_name}
+          if($tag -notmatch '^version_\d+\.\d+\.\d+$'){throw 'Not a stable upstream release'}
+          $revision=if($env:REQUESTED_REVISION){$env:REQUESTED_REVISION}else{'1'}
+          if($revision -notmatch '^[1-9][0-9]*$'){throw 'Invalid revision'}
+          "UPSTREAM_TAG=$tag" >> $env:GITHUB_ENV
+          "VERTEX_REVISION=$revision" >> $env:GITHUB_ENV
+          "VERTEX_ROOT=$env:LOCALAPPDATA\VERTEXBuild" >> $env:GITHUB_ENV
+      - uses: actions/cache@v6.1.0
+        with:
+          path: ${{ env.VERTEX_ROOT }}/deps
+          key: vertex-windows-2022-msvc-deps-${{ env.UPSTREAM_TAG }}
+      - name: Pinned compatible CMake
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force .dependencies | Out-Null
+          $url='https://github.com/Kitware/CMake/releases/download/v3.22.5'
+          Invoke-WebRequest "$url/cmake-3.22.5-windows-x86_64.zip" -OutFile .dependencies/cmake.zip
+          $sums=Invoke-RestMethod "$url/cmake-3.22.5-SHA-256.txt"
+          $line=($sums -split "`n" | Where-Object {$_ -match ' cmake-3.22.5-windows-x86_64.zip$'}).Trim()
+          if(!$line -or (Get-FileHash .dependencies/cmake.zip).Hash.ToLowerInvariant() -ne $line.Split(' ')[0]){throw 'CMake digest mismatch'}
+          Expand-Archive .dependencies/cmake.zip .dependencies/cmake-3.22.5
+      - name: Build and validate candidate
+        shell: pwsh
+        run: |
+          ./vertex_slicer/build.ps1 -UpstreamTag $env:UPSTREAM_TAG -Revision ([int]$env:VERTEX_REVISION) -WorkRoot $env:VERTEX_ROOT -CMake "$PWD/.dependencies/cmake-3.22.5/cmake-3.22.5-windows-x86_64/bin/cmake.exe"
+          python -m unittest discover -s vertex_slicer -p test_brand_source.py
+      - uses: actions/upload-artifact@v7.0.2
+        with:
+          name: VERTEX-SLICER-candidate-${{ env.UPSTREAM_TAG }}
+          path: |
+            vertex_slicer/dist/VERTEX-SLICER-Setup-*.exe
+            vertex_slicer/dist/VERTEX-SLICER-Source-*.zip
+            vertex_slicer/dist/SHA256-*.txt
+            vertex_slicer/dist/*/VALIDATION.json
+          if-no-files-found: error
+          retention-days: 30

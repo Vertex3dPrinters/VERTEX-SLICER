@@ -1,0 +1,18 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import vm from 'node:vm';
+import * as THREE from 'three';
+import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js';
+const source=fs.readFileSync(new URL('./app.js',import.meta.url),'utf8');
+const make=vm.runInNewContext(source.slice(source.indexOf('function makeGeometry('),source.indexOf('// Visual reconstruction:'))+'makeGeometry',{THREE,mergeGeometries});
+const bytes=new ArrayBuffer(6*3*4+9*4);
+new Float32Array(bytes,0,18).set([0,0,0,1,0,0,0,1,0,0,1,0,0,0,0,1,0,0]);
+new Uint32Array(bytes,72,9).set([0,1,2,3,4,5,0,0,1]);
+const mesh={path:[],color:[.09,.6,0],position:{offset:0,count:18},index:{offset:72,count:9},normal:null};
+const green=make(mesh,bytes);assert.equal(green.index.count,3,'Remove coincident and collapsed plastic triangles regardless of vertex numbering');
+assert.ok(green.getAttribute('normal').array.every(Number.isFinite));
+const metal=make({...mesh,color:[.5,.5,.5]},bytes);assert.equal(metal.index.count,9,'Do not alter unrelated mesh topology');
+const expression=source.slice(source.indexOf('    const material = batch.neonPetg?'),source.indexOf('    const object=new THREE.Mesh(geometry,material);'))+'\nmaterial';
+const material=vm.runInNewContext(expression,{THREE,batch:{neonPetg:true},chromeEnvironment:null,color:new THREE.Color()});
+assert.ok(material.isMeshPhysicalMaterial);assert.equal(material.side,THREE.FrontSide);assert.equal(material.transmission,.48);
+console.log('Translucent PETG retains its appearance with exterior faces only and no repeated/collapsed facets.');

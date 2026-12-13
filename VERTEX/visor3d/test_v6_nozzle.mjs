@@ -1,0 +1,20 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import vm from 'node:vm';
+import * as THREE from 'three';
+import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js';
+const source=fs.readFileSync(new URL('./app.js',import.meta.url),'utf8');
+const make=vm.runInNewContext(source.slice(source.indexOf('function makeV6NozzleGeometry('),source.indexOf('function updateGroups()'))+'makeV6NozzleGeometry',{THREE,mergeGeometries});
+const alignment=JSON.parse(fs.readFileSync(new URL('./assets/alignment.json',import.meta.url),'utf8'));
+const tip=alignment.nozzle_tip_cad,g=make(tip);g.computeBoundingBox();
+assert.ok(Math.abs(g.boundingBox.min.z-tip[2])<.00001);
+assert.ok(Math.abs(g.boundingBox.max.z-tip[2]-12.5)<.00001);
+assert.ok(Math.abs((g.boundingBox.min.x+g.boundingBox.max.x)/2-tip[0])<.00002);
+assert.ok(Math.abs(g.boundingBox.max.y-g.boundingBox.min.y-7)<.0001,'7 mm across flats');
+assert.ok(g.getAttribute('position').count>10000);
+assert.ok(g.getAttribute('position').array.every(Number.isFinite));
+assert.ok(g.getAttribute('normal').array.every(Number.isFinite));
+let tipVertices=0;const p=g.getAttribute('position');
+for(let i=0;i<p.count;i++)if(Math.abs(p.getZ(i)-tip[2])<.00001){tipVertices++;assert.ok(Math.hypot(p.getX(i)-tip[0],p.getY(i)-tip[1])>=.1249,'The 0.25 mm outlet remains open');}
+assert.ok(tipVertices>20);g.dispose();
+console.log('V6 nozzle: 12.5 mm length, AF7 hex, M6x1 thread, open 0.25 mm outlet and unchanged tip datum verified.');

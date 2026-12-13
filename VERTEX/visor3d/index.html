@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>VERTEX · En vivo</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.js","three/addons/":"/vendor/three/examples/jsm/"}}</script>
+</head>
+<body>
+  <main>
+    <section class="workspace" aria-label="Modelo tridimensional de la impresora">
+      <div class="canvas-head"><a class="brand" href="/" aria-label="VERTEX XL"><img src="/assets/vertex-xl-logo.png" alt="VERTEX XL" width="440" height="80"></a><div class="connection"><span id="connection-dot" class="dot"></span><span id="connection-text" role="status">Conectando…</span><span class="port">USB / —</span></div></div>
+      <span id="model-info" class="visually-hidden" role="status">Cargando…</span>
+      <div id="scene" tabindex="0" aria-label="Visor 3D. Arrastra para girar; utiliza las vistas para cambiar la cámara."></div>
+      <div id="loading" role="status"><span class="spinner"></span><strong>Cargando impresora</strong><small id="loading-detail"></small></div>
+      <nav class="views" aria-label="Vistas del modelo"><button data-view="iso" class="active" aria-pressed="true">Isométrica</button><button data-view="front" aria-pressed="false">Frontal</button><button data-view="top" aria-pressed="false">Superior</button><button data-view="nozzle" aria-pressed="false">Boquilla</button><button data-view="lcd" aria-pressed="false" disabled>Pantalla</button></nav>
+    </section>
+    <aside aria-label="Estado de la impresora">
+      <section class="lcd-panel"><div class="section-heading"><h1>Pantalla</h1><span id="lcd-status" class="status-label" role="status">Esperando</span></div><div class="lcd-bezel"><canvas id="lcd-screen" width="384" height="132" role="img" aria-label="Pantalla pendiente de recibir" hidden></canvas><p id="lcd-placeholder">Esperando LCD</p></div>
+        <div class="lcd-controls" role="group" aria-label="Mando de la pantalla">
+          <button class="control-button" data-lcd="L" aria-label="Girar el mando a la izquierda" disabled>↶ Girar</button>
+          <button class="control-button lcd-press" data-lcd="C" aria-label="Pulsar el mando de la pantalla" disabled>Pulsar</button>
+          <button class="control-button" data-lcd="R" aria-label="Girar el mando a la derecha" disabled>Girar ↷</button>
+        </div><p id="lcd-control-status" class="control-status" role="status" aria-live="polite"></p>
+      </section>
+      <section class="position-panel"><div class="section-heading"><h2>Posición</h2><span class="unit">mm</span></div>
+        <div class="coordinates"><div><span class="axis x">X</span><strong id="pos-x">—</strong></div><div><span class="axis y">Y</span><strong id="pos-y">—</strong></div><div><span class="axis z">Z</span><strong id="pos-z">—</strong></div></div>
+        <div class="reference"><span id="homing-text">Sin referencia</span><small id="alignment-text"></small></div>
+      </section>
+      <section class="control-panel" aria-labelledby="motion-title">
+        <div class="section-heading"><h2 id="motion-title">Mover ejes</h2><span class="unit">XYZ</span></div>
+        <div class="motion-pad"><div class="jog-ring" role="group" aria-label="Mando de ejes XY">
+          <button class="control-button jog-x-minus" data-jog="X" data-direction="-1" aria-label="Mover X negativo" disabled><span class="sector-label"><svg class="direction-icon arrow-left" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20V4m-6 6 6-6 6 6"/></svg><span>X −</span></span></button><button class="control-button jog-x-plus" data-jog="X" data-direction="1" aria-label="Mover X positivo" disabled><span class="sector-label"><svg class="direction-icon arrow-right" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20V4m-6 6 6-6 6 6"/></svg><span>X +</span></span></button>
+          <button class="control-button jog-up" data-jog="Y" data-direction="-1" aria-label="Mover cama hacia atrás, Y negativo" disabled><span class="sector-label"><svg class="direction-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20V4m-6 6 6-6 6 6"/></svg><span>Y −</span></span></button><button class="control-button jog-down" data-jog="Y" data-direction="1" aria-label="Mover cama hacia delante, Y positivo" disabled><span class="sector-label"><svg class="direction-icon arrow-down" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20V4m-6 6 6-6 6 6"/></svg><span>Y +</span></span></button>
+          <button id="home-all" class="control-button" aria-label="Home XYZ" disabled><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m3 11 9-8 9 8M5 10v10h5v-6h4v6h5V10"/></svg><span>Home</span></button>
+        </div><div class="z-controls" role="group" aria-label="Mover eje Z"><button class="control-button" data-jog="Z" data-direction="1" aria-label="Subir Z" disabled><svg class="direction-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20V4m-6 6 6-6 6 6"/></svg><span>Z +</span></button><button class="control-button" data-jog="Z" data-direction="-1" aria-label="Bajar Z" disabled><svg class="direction-icon arrow-down" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20V4m-6 6 6-6 6 6"/></svg><span>Z −</span></button></div></div>
+        <fieldset class="step-selector"><legend>Paso</legend><div class="step-options"><label><input type="radio" name="jog-step" value="0.1"><span>0,1 mm</span></label><label><input type="radio" name="jog-step" value="1" checked><span>1 mm</span></label><label><input type="radio" name="jog-step" value="10"><span>10 mm</span></label></div></fieldset>
+        <p id="motion-hint" class="muted">Haz Home XYZ para activar el movimiento.</p>
+      </section>
+      <section class="control-panel" aria-labelledby="heat-title">
+        <div class="section-heading"><h2 id="heat-title">Calentar</h2><span class="unit">°C</span></div>
+        <div class="preset-grid"><button class="control-button" data-preheat="PLA" disabled>PLA <small>215 / 60 °C</small></button><button class="control-button" data-preheat="PETG" disabled>PETG <small>230 / 85 °C</small></button></div>
+        <form id="nozzle-form" class="heater-form"><label for="nozzle-target">Boquilla <small id="nozzle-reading">—</small></label><input id="nozzle-target" type="number" min="0" max="260" step="1" value="215" required inputmode="numeric"><button class="control-button" type="submit" disabled>Fijar</button></form>
+        <form id="bed-form" class="heater-form"><label for="bed-target">Cama <small id="bed-reading">—</small></label><input id="bed-target" type="number" min="0" max="100" step="1" value="60" required inputmode="numeric"><button class="control-button" type="submit" disabled>Fijar</button></form>
+        <button id="heaters-off" class="control-button off-button" disabled>Apagar calentadores</button>
+      </section>
+      <p id="control-status" class="control-status" role="status" aria-live="polite"></p>
+      <details class="panel"><summary>Visibilidad</summary><div class="panel-body"><label><span>Cama y carro Y</span><input id="show-bed" type="checkbox" checked></label><label><span>Puente X</span><input id="show-gantry" type="checkbox" checked></label><label><span>Extrusor</span><input id="show-toolhead" type="checkbox" checked></label><label><span>Solo boquilla</span><input id="only-nozzle" type="checkbox"></label><label><span>Atenuar bastidor</span><input id="dim-frame" type="checkbox"></label><label><span>Volumen de impresión</span><input id="show-volume" type="checkbox"></label><label><span id="filament-label">Filamento</span><input id="show-filament" type="checkbox" checked></label></div></details>
+      <details class="panel"><summary>Recorrido XYZ</summary><div class="panel-body"><div id="limits" class="limits"></div><p id="verified-range" class="muted"></p></div></details>
+      <details class="panel"><summary>Simulación CAD</summary><div class="panel-body"><button id="replay-run" disabled>Reproducir prueba</button><label for="preview-pose">Posición</label><select id="preview-pose" disabled><option value="">Seguimiento USB</option></select><p id="preview-result" class="muted"></p><ul id="preview-parts" class="muted"></ul></div></details>
+      <details class="panel"><summary>Diagnóstico</summary><div class="panel-body"><p id="driver-summary" class="muted"></p><pre id="driver-data"></pre><h2>USB</h2><pre id="serial-log" aria-label="Últimas respuestas de la impresora"></pre></div></details>
+      <footer><span>VERTEX XL</span><a href="/assets/lcd-font-NOTICE.txt">MK404 · GPLv3</a></footer>
+    </aside>
+  </main>
+  <script type="module">
+    import {initializeLocale, t, translateTree, viewerLocale} from './locale.js';
+    await initializeLocale();
+    translateTree(document.body);
+    document.body.dataset.printer=new URLSearchParams(location.search).get('printer')==='L'?'L':'XL';
+    const printer=document.body.dataset.printer,brand=document.querySelector('.brand');
+    document.title="VERTEX "+printer+" · "+t("En vivo");
+    document.querySelector('#loading strong').textContent=t('Cargando VERTEX {model}', {model: printer});
+    brand.href='/?printer='+printer+'&lang='+encodeURIComponent(viewerLocale());brand.setAttribute('aria-label','VERTEX '+printer);
+    brand.querySelector('img').alt='VERTEX '+printer;
+    if(printer==='L')brand.querySelector('img').src='/assets/vertex-l-logo.svg';
+    await Promise.all([import('./app.js'), import('./firmware.js')]);
+  </script>
+</body>
+</html>

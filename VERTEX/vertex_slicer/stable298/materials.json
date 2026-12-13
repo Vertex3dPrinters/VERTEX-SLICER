@@ -1,0 +1,7658 @@
+{
+  "3D-Fuel Buzzed": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "3D-Fuel Buzzed",
+      "source_flow": 0.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "3D-Fuel Buzzed",
+      "source_flow": 0.0,
+      "flow": 6,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "3D-Fuel EasiPrint PLA": {
+    "0.25": {
+      "base": "3D-Fuel EasiPrint PLA",
+      "source_flow": 0.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "3D-Fuel EasiPrint PLA",
+      "source_flow": 0.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "3D-Fuel EasiPrint PLA",
+      "source_flow": 0.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "3D-Fuel EasiPrint PLA",
+      "source_flow": 0.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "3D-Fuel PET-CF": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "3D-Fuel PET-CF",
+      "source_flow": 8.0,
+      "flow": 5,
+      "type": "PET",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "3D-Fuel PET-CF",
+      "source_flow": 8.0,
+      "flow": 6,
+      "type": "PET",
+      "abrasive": true
+    }
+  },
+  "3D-Fuel Pro PCTG": {
+    "0.25": {
+      "base": "3D-Fuel Pro PCTG",
+      "source_flow": 8.0,
+      "flow": 4,
+      "type": "PCTG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "3D-Fuel Pro PCTG",
+      "source_flow": 8.0,
+      "flow": 8,
+      "type": "PCTG",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "3D-Fuel Pro PCTG",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PCTG",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "3D-Fuel Pro PCTG",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PCTG",
+      "abrasive": false
+    }
+  },
+  "3D-Fuel Pro PCTG Matte Black": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "3D-Fuel Pro PCTG Matte Black @XL 0.6",
+      "source_flow": 14.0,
+      "flow": 5,
+      "type": "PCTG",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "3D-Fuel Pro PCTG Matte Black @XL 0.8",
+      "source_flow": 18.0,
+      "flow": 6,
+      "type": "PCTG",
+      "abrasive": true
+    }
+  },
+  "3D-Fuel Pro PCTG ReFuel": {
+    "0.25": {
+      "base": "3D-Fuel Pro PCTG ReFuel",
+      "source_flow": 8.0,
+      "flow": 4,
+      "type": "PCTG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "3D-Fuel Pro PCTG ReFuel",
+      "source_flow": 8.0,
+      "flow": 8,
+      "type": "PCTG",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "3D-Fuel Pro PCTG ReFuel",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PCTG",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "3D-Fuel Pro PCTG ReFuel",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PCTG",
+      "abrasive": false
+    }
+  },
+  "3D-Fuel Pro PETG": {
+    "0.25": {
+      "base": "3D-Fuel Pro PETG",
+      "source_flow": 8.0,
+      "flow": 4,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "3D-Fuel Pro PETG",
+      "source_flow": 8.0,
+      "flow": 8,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "3D-Fuel Pro PETG",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "3D-Fuel Pro PETG",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    }
+  },
+  "3D-Fuel Pro PETG Refuel": {
+    "0.25": {
+      "base": "3D-Fuel Pro PETG Refuel",
+      "source_flow": 8.0,
+      "flow": 4,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "3D-Fuel Pro PETG Refuel",
+      "source_flow": 8.0,
+      "flow": 8,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "3D-Fuel Pro PETG Refuel",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "3D-Fuel Pro PETG Refuel",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    }
+  },
+  "3D-Fuel Pro PLA": {
+    "0.25": {
+      "base": "3D-Fuel Pro PLA",
+      "source_flow": 0.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "3D-Fuel Pro PLA",
+      "source_flow": 0.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "3D-Fuel Pro PLA",
+      "source_flow": 0.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "3D-Fuel Pro PLA",
+      "source_flow": 0.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "3D-Fuel Silk PLA+": {
+    "0.25": {
+      "base": "3D-Fuel Silk PLA+",
+      "source_flow": 10.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "3D-Fuel Silk PLA+",
+      "source_flow": 10.0,
+      "flow": 10.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "3D-Fuel Silk PLA+",
+      "source_flow": 10.0,
+      "flow": 10.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "3D-Fuel Silk PLA+",
+      "source_flow": 10.0,
+      "flow": 10.0,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "3D-Fuel Standard PLA": {
+    "0.25": {
+      "base": "3D-Fuel Standard PLA",
+      "source_flow": 0.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "3D-Fuel Standard PLA",
+      "source_flow": 0.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "3D-Fuel Standard PLA",
+      "source_flow": 0.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "3D-Fuel Standard PLA",
+      "source_flow": 0.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "3D-Fuel Standard PLA+": {
+    "0.25": {
+      "base": "3D-Fuel Standard PLA+",
+      "source_flow": 10.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "3D-Fuel Standard PLA+",
+      "source_flow": 10.0,
+      "flow": 10.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "3D-Fuel Standard PLA+",
+      "source_flow": 10.0,
+      "flow": 10.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "3D-Fuel Standard PLA+",
+      "source_flow": 10.0,
+      "flow": 10.0,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "3D-Fuel Standard PLA+ ReFuel": {
+    "0.25": {
+      "base": "3D-Fuel Standard PLA+ ReFuel",
+      "source_flow": 10.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "3D-Fuel Standard PLA+ ReFuel",
+      "source_flow": 10.0,
+      "flow": 10.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "3D-Fuel Standard PLA+ ReFuel",
+      "source_flow": 10.0,
+      "flow": 10.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "3D-Fuel Standard PLA+ ReFuel",
+      "source_flow": 10.0,
+      "flow": 10.0,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "3D-Fuel Tough PLA+": {
+    "0.25": {
+      "base": "3D-Fuel Tough PLA+",
+      "source_flow": 10.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "3D-Fuel Tough PLA+",
+      "source_flow": 10.0,
+      "flow": 10.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "3D-Fuel Tough PLA+",
+      "source_flow": 10.0,
+      "flow": 10.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "3D-Fuel Tough PLA+",
+      "source_flow": 10.0,
+      "flow": 10.0,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "3D-Fuel Tough Pro PLA+": {
+    "0.25": {
+      "base": "3D-Fuel Tough Pro PLA+",
+      "source_flow": 10.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "3D-Fuel Tough Pro PLA+",
+      "source_flow": 10.0,
+      "flow": 10.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "3D-Fuel Tough Pro PLA+",
+      "source_flow": 10.0,
+      "flow": 10.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "3D-Fuel Tough Pro PLA+",
+      "source_flow": 10.0,
+      "flow": 10.0,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "3D-Fuel Tough Pro PLA+ ReFuel": {
+    "0.25": {
+      "base": "3D-Fuel Tough Pro PLA+ ReFuel",
+      "source_flow": 10.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "3D-Fuel Tough Pro PLA+ ReFuel",
+      "source_flow": 10.0,
+      "flow": 10.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "3D-Fuel Tough Pro PLA+ ReFuel",
+      "source_flow": 10.0,
+      "flow": 10.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "3D-Fuel Tough Pro PLA+ ReFuel",
+      "source_flow": 10.0,
+      "flow": 10.0,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "3D-Fuel Workday ABS": {
+    "0.25": {
+      "base": "3D-Fuel Workday ABS",
+      "source_flow": 0.0,
+      "flow": 4,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "3D-Fuel Workday ABS",
+      "source_flow": 0.0,
+      "flow": 9,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "3D-Fuel Workday ABS",
+      "source_flow": 0.0,
+      "flow": 10,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "3D-Fuel Workday ABS",
+      "source_flow": 0.0,
+      "flow": 11,
+      "type": "ABS",
+      "abrasive": false
+    }
+  },
+  "3D-Fuel Wound up": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "3D-Fuel Wound up",
+      "source_flow": 0.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "3D-Fuel Wound up",
+      "source_flow": 0.0,
+      "flow": 6,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "3DJAKE ecoPLA": {
+    "0.25": {
+      "base": "3DJAKE ecoPLA @XL",
+      "source_flow": 14.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "3DJAKE ecoPLA @XL",
+      "source_flow": 14.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "3DJAKE ecoPLA @XL 0.6",
+      "source_flow": 15.5,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "3DJAKE ecoPLA @XL 0.8",
+      "source_flow": 19.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "3DXTECH CarbonX PEKK-A+CF15": {
+    "0.25": "specialized printer only",
+    "0.4": "specialized printer only",
+    "0.6": "specialized printer only",
+    "0.8": "specialized printer only"
+  },
+  "3DXTECH FibreX PEEK+GF20": {
+    "0.25": "specialized printer only",
+    "0.4": "specialized printer only",
+    "0.6": "specialized printer only",
+    "0.8": "specialized printer only"
+  },
+  "Alzament Basic PLA": {
+    "0.25": {
+      "base": "Alzament Basic PLA",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Alzament Basic PLA",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Alzament Basic PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Alzament Basic PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "AmazonBasics PLA": {
+    "0.25": {
+      "base": "AmazonBasics PLA",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "AmazonBasics PLA",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "AmazonBasics PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "AmazonBasics PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "AmazonBasics TPU": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "AmazonBasics TPU",
+      "source_flow": 1.8,
+      "flow": 1.8,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "AmazonBasics TPU",
+      "source_flow": 1.8,
+      "flow": 1.8,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "AmazonBasics TPU",
+      "source_flow": 1.8,
+      "flow": 1.8,
+      "type": "FLEX",
+      "abrasive": false
+    }
+  },
+  "Buddy3D ABS": {
+    "0.25": {
+      "base": "Buddy3D ABS",
+      "source_flow": 11.0,
+      "flow": 4,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Buddy3D ABS",
+      "source_flow": 11.0,
+      "flow": 9,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Buddy3D ABS",
+      "source_flow": 11.0,
+      "flow": 10,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Buddy3D ABS @0.8 nozzle",
+      "source_flow": 15.0,
+      "flow": 11,
+      "type": "ABS",
+      "abrasive": false
+    }
+  },
+  "Buddy3D ABS ESD": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "Buddy3D ABS ESD",
+      "source_flow": 11.0,
+      "flow": 5,
+      "type": "ABS",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "Buddy3D ABS ESD @0.8 nozzle",
+      "source_flow": 15.0,
+      "flow": 6,
+      "type": "ABS",
+      "abrasive": true
+    }
+  },
+  "Buddy3D ABS MATT": {
+    "0.25": {
+      "base": "Buddy3D ABS MATT",
+      "source_flow": 11.0,
+      "flow": 4,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Buddy3D ABS MATT",
+      "source_flow": 11.0,
+      "flow": 9,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Buddy3D ABS MATT",
+      "source_flow": 11.0,
+      "flow": 10,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Buddy3D ABS MATT @0.8 nozzle",
+      "source_flow": 15.0,
+      "flow": 11,
+      "type": "ABS",
+      "abrasive": false
+    }
+  },
+  "Buddy3D ASA": {
+    "0.25": {
+      "base": "Buddy3D ASA",
+      "source_flow": 11.0,
+      "flow": 4,
+      "type": "ASA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Buddy3D ASA",
+      "source_flow": 11.0,
+      "flow": 9,
+      "type": "ASA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Buddy3D ASA",
+      "source_flow": 11.0,
+      "flow": 10,
+      "type": "ASA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Buddy3D ASA @0.8 nozzle",
+      "source_flow": 15.0,
+      "flow": 11,
+      "type": "ASA",
+      "abrasive": false
+    }
+  },
+  "Buddy3D PETG": {
+    "0.25": {
+      "base": "Buddy3D PETG",
+      "source_flow": 8.0,
+      "flow": 4,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Buddy3D PETG",
+      "source_flow": 8.0,
+      "flow": 8,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.6": "nozzle restriction",
+    "0.8": {
+      "base": "Buddy3D PETG @0.8 nozzle",
+      "source_flow": 20.0,
+      "flow": 13,
+      "type": "PETG",
+      "abrasive": false
+    }
+  },
+  "Buddy3D PLA": {
+    "0.25": {
+      "base": "Buddy3D PLA",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Buddy3D PLA",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Buddy3D PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Buddy3D PLA @0.8 nozzle",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Buddy3D PLA SILK": {
+    "0.25": {
+      "base": "Buddy3D PLA SILK @MK4S",
+      "source_flow": 7.5,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Buddy3D PLA SILK @MK4S",
+      "source_flow": 7.5,
+      "flow": 7.5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Buddy3D PLA SILK @MK4S 0.6",
+      "source_flow": 9.0,
+      "flow": 9.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Buddy3D PLA SILK @0.8 nozzle",
+      "source_flow": 12.0,
+      "flow": 12.0,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "ColorFabb ASA": {
+    "0.25": {
+      "base": "ColorFabb ASA @XL",
+      "source_flow": 10.0,
+      "flow": 4,
+      "type": "ASA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "ColorFabb ASA @XL",
+      "source_flow": 10.0,
+      "flow": 9,
+      "type": "ASA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "ColorFabb ASA @XL 0.6",
+      "source_flow": 15.0,
+      "flow": 10,
+      "type": "ASA",
+      "abrasive": false
+    },
+    "0.8": "nozzle restriction"
+  },
+  "ColorFabb GlowFill": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "ColorFabb GlowFill @XL 0.6",
+      "source_flow": 7.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": true
+    },
+    "0.8": "nozzle restriction"
+  },
+  "ColorFabb HT": {
+    "0.25": {
+      "base": "ColorFabb HT",
+      "source_flow": 5.0,
+      "flow": 4,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "ColorFabb HT",
+      "source_flow": 5.0,
+      "flow": 5.0,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "ColorFabb HT",
+      "source_flow": 5.0,
+      "flow": 5.0,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "ColorFabb HT",
+      "source_flow": 5.0,
+      "flow": 5.0,
+      "type": "PETG",
+      "abrasive": false
+    }
+  },
+  "ColorFabb PA Neat": {
+    "0.25": {
+      "base": "ColorFabb PA Neat @XL",
+      "source_flow": 3.0,
+      "flow": 2,
+      "type": "PA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "ColorFabb PA Neat @XL",
+      "source_flow": 3.0,
+      "flow": 3.0,
+      "type": "PA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "ColorFabb PA Neat @XL 0.6",
+      "source_flow": 7.0,
+      "flow": 6,
+      "type": "PA",
+      "abrasive": false
+    },
+    "0.8": "nozzle restriction"
+  },
+  "ColorFabb PA-CF": {
+    "0.25": "specialized printer only",
+    "0.4": "specialized printer only",
+    "0.6": {
+      "base": "ColorFabb PA-CF @XL 0.6",
+      "source_flow": 6.0,
+      "flow": 5,
+      "type": "PA",
+      "abrasive": true
+    },
+    "0.8": "specialized printer only"
+  },
+  "ColorFabb PETG": {
+    "0.25": {
+      "base": "ColorFabb PETG @XL",
+      "source_flow": 12.0,
+      "flow": 4,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "ColorFabb PETG @XL",
+      "source_flow": 12.0,
+      "flow": 8,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "ColorFabb PETG @XL 0.6",
+      "source_flow": 15.0,
+      "flow": 11,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.8": "nozzle restriction"
+  },
+  "ColorFabb PLA Economy": {
+    "0.25": {
+      "base": "ColorFabb PLA Economy @XL",
+      "source_flow": 10.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "ColorFabb PLA Economy @XL",
+      "source_flow": 10.0,
+      "flow": 10.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "ColorFabb PLA Economy @XL 0.6",
+      "source_flow": 14.0,
+      "flow": 14.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": "nozzle restriction"
+  },
+  "ColorFabb PLA High Speed PRO": {
+    "0.25": {
+      "base": "ColorFabb PLA High Speed PRO @XL",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "ColorFabb PLA High Speed PRO @XL",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "ColorFabb PLA High Speed PRO @XL 0.6",
+      "source_flow": 15.5,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "ColorFabb PLA High Speed PRO @XL 0.8",
+      "source_flow": 19.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "ColorFabb PLA-PHA": {
+    "0.25": {
+      "base": "ColorFabb PLA-PHA",
+      "source_flow": 10.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "ColorFabb PLA-PHA",
+      "source_flow": 10.0,
+      "flow": 10.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "ColorFabb PLA-PHA",
+      "source_flow": 10.0,
+      "flow": 10.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "ColorFabb PLA-PHA",
+      "source_flow": 10.0,
+      "flow": 10.0,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "ColorFabb TPU 85A": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "ColorFabb TPU 85A @XL",
+      "source_flow": 2.0,
+      "flow": 2.0,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "ColorFabb TPU 85A @XL 0.6",
+      "source_flow": 3.0,
+      "flow": 3.0,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.8": "nozzle restriction"
+  },
+  "ColorFabb TPU 95A": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "ColorFabb TPU 95A @XL",
+      "source_flow": 3.0,
+      "flow": 2.4,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "ColorFabb TPU 95A @XL 0.6",
+      "source_flow": 4.0,
+      "flow": 3.2,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.8": "nozzle restriction"
+  },
+  "ColorFabb VarioShore TPU": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "ColorFabb VarioShore TPU",
+      "source_flow": 1.35,
+      "flow": 1.35,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "ColorFabb VarioShore TPU",
+      "source_flow": 1.35,
+      "flow": 1.35,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "ColorFabb VarioShore TPU",
+      "source_flow": 1.35,
+      "flow": 1.35,
+      "type": "FLEX",
+      "abrasive": false
+    }
+  },
+  "ColorFabb Vibers": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "ColorFabb Vibers @XL 0.6",
+      "source_flow": 6.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": true
+    },
+    "0.8": "nozzle restriction"
+  },
+  "ColorFabb XT": {
+    "0.25": {
+      "base": "ColorFabb XT",
+      "source_flow": 6.0,
+      "flow": 4,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "ColorFabb XT",
+      "source_flow": 6.0,
+      "flow": 6.0,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "ColorFabb XT",
+      "source_flow": 6.0,
+      "flow": 6.0,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "ColorFabb XT",
+      "source_flow": 6.0,
+      "flow": 6.0,
+      "type": "PETG",
+      "abrasive": false
+    }
+  },
+  "ColorFabb XT-CF20": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "ColorFabb XT-CF20",
+      "source_flow": 4.0,
+      "flow": 4.0,
+      "type": "PETG",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "ColorFabb XT-CF20",
+      "source_flow": 4.0,
+      "flow": 4.0,
+      "type": "PETG",
+      "abrasive": true
+    }
+  },
+  "ColorFabb allPHA": {
+    "0.25": {
+      "base": "ColorFabb allPHA @XL",
+      "source_flow": 4.0,
+      "flow": 4.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "ColorFabb allPHA @XL",
+      "source_flow": 4.0,
+      "flow": 4.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "ColorFabb allPHA @XL 0.6",
+      "source_flow": 6.0,
+      "flow": 6.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": "nozzle restriction"
+  },
+  "ColorFabb bronzeFill": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "ColorFabb bronzeFill",
+      "source_flow": 4.0,
+      "flow": 4.0,
+      "type": "PLA",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "ColorFabb bronzeFill",
+      "source_flow": 4.0,
+      "flow": 4.0,
+      "type": "PLA",
+      "abrasive": true
+    }
+  },
+  "ColorFabb copperFill": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "ColorFabb copperFill",
+      "source_flow": 4.0,
+      "flow": 4.0,
+      "type": "PLA",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "ColorFabb copperFill",
+      "source_flow": 4.0,
+      "flow": 4.0,
+      "type": "PLA",
+      "abrasive": true
+    }
+  },
+  "ColorFabb corkFill": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "ColorFabb corkFill",
+      "source_flow": 5.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "ColorFabb corkFill",
+      "source_flow": 5.0,
+      "flow": 5.0,
+      "type": "PLA",
+      "abrasive": true
+    }
+  },
+  "ColorFabb nGen": {
+    "0.25": {
+      "base": "ColorFabb nGen",
+      "source_flow": 8.0,
+      "flow": 4,
+      "type": "NGEN",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "ColorFabb nGen",
+      "source_flow": 8.0,
+      "flow": 8,
+      "type": "NGEN",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "ColorFabb nGen",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "NGEN",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "ColorFabb nGen",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "NGEN",
+      "abrasive": false
+    }
+  },
+  "ColorFabb nGen flex": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "ColorFabb nGen flex",
+      "source_flow": 5.0,
+      "flow": 2.4,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "ColorFabb nGen flex",
+      "source_flow": 5.0,
+      "flow": 3.2,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "ColorFabb nGen flex",
+      "source_flow": 5.0,
+      "flow": 3.6,
+      "type": "FLEX",
+      "abrasive": false
+    }
+  },
+  "ColorFabb nGen-CF10": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "ColorFabb nGen-CF10 @XL 0.6",
+      "source_flow": 10.0,
+      "flow": 5,
+      "type": "NGEN",
+      "abrasive": true
+    },
+    "0.8": "nozzle restriction"
+  },
+  "ColorFabb rPLA": {
+    "0.25": {
+      "base": "ColorFabb rPLA @XL",
+      "source_flow": 10.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "ColorFabb rPLA @XL",
+      "source_flow": 10.0,
+      "flow": 10.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "ColorFabb rPLA @XL 0.6",
+      "source_flow": 14.0,
+      "flow": 14.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": "nozzle restriction"
+  },
+  "ColorFabb steelFill": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "ColorFabb steelFill",
+      "source_flow": 8.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "ColorFabb steelFill",
+      "source_flow": 8.0,
+      "flow": 6,
+      "type": "PLA",
+      "abrasive": true
+    }
+  },
+  "ColorFabb woodFill": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "ColorFabb woodFill",
+      "source_flow": 9.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "ColorFabb woodFill",
+      "source_flow": 9.0,
+      "flow": 6,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Cookiecad PLA": {
+    "0.25": {
+      "base": "Cookiecad PLA",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Cookiecad PLA",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Cookiecad PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Cookiecad PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Das Filament PLA": {
+    "0.25": {
+      "base": "Das Filament PLA",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Das Filament PLA",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Das Filament PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Das Filament PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Devil Design PETG": {
+    "0.25": {
+      "base": "Devil Design PETG",
+      "source_flow": 8.0,
+      "flow": 4,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Devil Design PETG",
+      "source_flow": 8.0,
+      "flow": 8,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Devil Design PETG @0.6 nozzle",
+      "source_flow": 15.0,
+      "flow": 11,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Devil Design PETG",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    }
+  },
+  "Devil Design PLA": {
+    "0.25": {
+      "base": "Devil Design PLA",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Devil Design PLA",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Devil Design PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Devil Design PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Devil Design PLA Silk": {
+    "0.25": {
+      "base": "Devil Design PLA Silk",
+      "source_flow": 7.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Devil Design PLA Silk",
+      "source_flow": 7.0,
+      "flow": 7.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Devil Design PLA Silk",
+      "source_flow": 7.0,
+      "flow": 7.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Devil Design PLA Silk",
+      "source_flow": 7.0,
+      "flow": 7.0,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "E3D Edge": {
+    "0.25": {
+      "base": "E3D Edge",
+      "source_flow": 8.0,
+      "flow": 4,
+      "type": "EDGE",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "E3D Edge",
+      "source_flow": 8.0,
+      "flow": 8,
+      "type": "EDGE",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "E3D Edge",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "EDGE",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "E3D Edge",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "EDGE",
+      "abrasive": false
+    }
+  },
+  "E3D PC-ABS": {
+    "0.25": {
+      "base": "E3D PC-ABS",
+      "source_flow": 11.0,
+      "flow": 2,
+      "type": "PC",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "E3D PC-ABS",
+      "source_flow": 11.0,
+      "flow": 5,
+      "type": "PC",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "E3D PC-ABS",
+      "source_flow": 11.0,
+      "flow": 6,
+      "type": "PC",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "E3D PC-ABS",
+      "source_flow": 11.0,
+      "flow": 7,
+      "type": "PC",
+      "abrasive": false
+    }
+  },
+  "EUMAKERS PLA": {
+    "0.25": {
+      "base": "EUMAKERS PLA",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "EUMAKERS PLA",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "EUMAKERS PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "EUMAKERS PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Elegoo PLA": {
+    "0.25": {
+      "base": "Elegoo PLA",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Elegoo PLA",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Elegoo PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Elegoo PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Elegoo Rapid PETG": {
+    "0.25": {
+      "base": "Elegoo Rapid PETG",
+      "source_flow": 12.0,
+      "flow": 4,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Elegoo Rapid PETG",
+      "source_flow": 12.0,
+      "flow": 8,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Elegoo Rapid PETG",
+      "source_flow": 12.0,
+      "flow": 11,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Elegoo Rapid PETG",
+      "source_flow": 12.0,
+      "flow": 12.0,
+      "type": "PETG",
+      "abrasive": false
+    }
+  },
+  "Elegoo Rapid PLA+": {
+    "0.25": {
+      "base": "Elegoo Rapid PLA+",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Elegoo Rapid PLA+",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Elegoo Rapid PLA+",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Elegoo Rapid PLA+",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Eolas Prints INGEO 850": {
+    "0.25": {
+      "base": "Eolas Prints INGEO 850",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Eolas Prints INGEO 850",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Eolas Prints INGEO 850",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Eolas Prints INGEO 850",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Eolas Prints INGEO 870": {
+    "0.25": {
+      "base": "Eolas Prints INGEO 870",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Eolas Prints INGEO 870",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Eolas Prints INGEO 870",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Eolas Prints INGEO 870",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Eolas Prints PETG": {
+    "0.25": {
+      "base": "Eolas Prints PETG",
+      "source_flow": 8.0,
+      "flow": 4,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Eolas Prints PETG",
+      "source_flow": 8.0,
+      "flow": 8,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Eolas Prints PETG",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Eolas Prints PETG",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    }
+  },
+  "Eolas Prints PETG - UV Resistant": {
+    "0.25": {
+      "base": "Eolas Prints PETG - UV Resistant",
+      "source_flow": 8.0,
+      "flow": 4,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Eolas Prints PETG - UV Resistant",
+      "source_flow": 8.0,
+      "flow": 8,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Eolas Prints PETG - UV Resistant",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Eolas Prints PETG - UV Resistant",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    }
+  },
+  "Eolas Prints PLA": {
+    "0.25": {
+      "base": "Eolas Prints PLA",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Eolas Prints PLA",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Eolas Prints PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Eolas Prints PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Eolas Prints PLA Matte": {
+    "0.25": {
+      "base": "Eolas Prints PLA Matte",
+      "source_flow": 14.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Eolas Prints PLA Matte",
+      "source_flow": 14.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Eolas Prints PLA Matte",
+      "source_flow": 14.0,
+      "flow": 14.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Eolas Prints PLA Matte",
+      "source_flow": 14.0,
+      "flow": 14.0,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Eolas Prints TPU 93A": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "Eolas Prints TPU 93A",
+      "source_flow": 1.2,
+      "flow": 1.2,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Eolas Prints TPU 93A",
+      "source_flow": 1.2,
+      "flow": 1.2,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Eolas Prints TPU 93A",
+      "source_flow": 1.2,
+      "flow": 1.2,
+      "type": "FLEX",
+      "abrasive": false
+    }
+  },
+  "Esun ABS": {
+    "0.25": {
+      "base": "Esun ABS",
+      "source_flow": 11.0,
+      "flow": 4,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Esun ABS",
+      "source_flow": 11.0,
+      "flow": 9,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Esun ABS",
+      "source_flow": 11.0,
+      "flow": 10,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Esun ABS",
+      "source_flow": 11.0,
+      "flow": 11,
+      "type": "ABS",
+      "abrasive": false
+    }
+  },
+  "Esun PLA": {
+    "0.25": {
+      "base": "Esun PLA",
+      "source_flow": 13.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Esun PLA",
+      "source_flow": 13.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Esun PLA",
+      "source_flow": 13.0,
+      "flow": 13.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Esun PLA",
+      "source_flow": 13.0,
+      "flow": 13.0,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Extrudr BioFusion": {
+    "0.25": {
+      "base": "Extrudr BioFusion",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Extrudr BioFusion",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Extrudr BioFusion",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Extrudr BioFusion",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Extrudr DuraPro ASA": {
+    "0.25": {
+      "base": "Extrudr DuraPro ASA",
+      "source_flow": 10.0,
+      "flow": 4,
+      "type": "ASA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Extrudr DuraPro ASA",
+      "source_flow": 10.0,
+      "flow": 9,
+      "type": "ASA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Extrudr DuraPro ASA",
+      "source_flow": 10.0,
+      "flow": 10,
+      "type": "ASA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Extrudr DuraPro ASA",
+      "source_flow": 10.0,
+      "flow": 10.0,
+      "type": "ASA",
+      "abrasive": false
+    }
+  },
+  "Extrudr Flax": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "Extrudr Flax",
+      "source_flow": 11.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Extrudr Flax",
+      "source_flow": 11.0,
+      "flow": 6,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Extrudr Flex Hard": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "Extrudr Flex Hard",
+      "source_flow": 3.0,
+      "flow": 2.4,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Extrudr Flex Hard",
+      "source_flow": 3.0,
+      "flow": 3.0,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Extrudr Flex Hard",
+      "source_flow": 3.0,
+      "flow": 3.0,
+      "type": "FLEX",
+      "abrasive": false
+    }
+  },
+  "Extrudr Flex Medium": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "Extrudr Flex Medium",
+      "source_flow": 3.0,
+      "flow": 2.4,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Extrudr Flex Medium",
+      "source_flow": 3.0,
+      "flow": 3.0,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Extrudr Flex Medium",
+      "source_flow": 3.0,
+      "flow": 3.0,
+      "type": "FLEX",
+      "abrasive": false
+    }
+  },
+  "Extrudr Flex SemiSoft": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "Extrudr Flex SemiSoft",
+      "source_flow": 1.8,
+      "flow": 1.8,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Extrudr Flex SemiSoft",
+      "source_flow": 1.8,
+      "flow": 1.8,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Extrudr Flex SemiSoft",
+      "source_flow": 1.8,
+      "flow": 1.8,
+      "type": "FLEX",
+      "abrasive": false
+    }
+  },
+  "Extrudr GreenTEC": {
+    "0.25": {
+      "base": "Extrudr GreenTEC",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Extrudr GreenTEC",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Extrudr GreenTEC",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Extrudr GreenTEC",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Extrudr GreenTEC Pro": {
+    "0.25": {
+      "base": "Extrudr GreenTEC Pro",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Extrudr GreenTEC Pro",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Extrudr GreenTEC Pro",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Extrudr GreenTEC Pro",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Extrudr GreenTEC Pro Carbon": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "Extrudr GreenTEC Pro Carbon",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "Extrudr GreenTEC Pro Carbon",
+      "source_flow": 15.0,
+      "flow": 6,
+      "type": "PLA",
+      "abrasive": true
+    }
+  },
+  "Extrudr PETG": {
+    "0.25": {
+      "base": "Extrudr PETG",
+      "source_flow": 8.0,
+      "flow": 4,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Extrudr PETG",
+      "source_flow": 8.0,
+      "flow": 8,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Extrudr PETG",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Extrudr PETG",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    }
+  },
+  "Extrudr PLA NX1": {
+    "0.25": {
+      "base": "Extrudr PLA NX1",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Extrudr PLA NX1",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Extrudr PLA NX1",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Extrudr PLA NX1",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Extrudr PLA NX2": {
+    "0.25": {
+      "base": "Extrudr PLA NX2",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Extrudr PLA NX2",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Extrudr PLA NX2",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Extrudr PLA NX2",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Extrudr XPETG CF": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "Extrudr XPETG CF",
+      "source_flow": 8.0,
+      "flow": 5,
+      "type": "PETG",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "Extrudr XPETG CF",
+      "source_flow": 8.0,
+      "flow": 6,
+      "type": "PETG",
+      "abrasive": true
+    }
+  },
+  "Extrudr XPETG Matt": {
+    "0.25": {
+      "base": "Extrudr XPETG Matt",
+      "source_flow": 8.0,
+      "flow": 4,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Extrudr XPETG Matt",
+      "source_flow": 8.0,
+      "flow": 8,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Extrudr XPETG Matt",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Extrudr XPETG Matt",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    }
+  },
+  "Fiberlogy ASA": {
+    "0.25": {
+      "base": "Fiberlogy ASA",
+      "source_flow": 11.0,
+      "flow": 4,
+      "type": "ASA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Fiberlogy ASA",
+      "source_flow": 11.0,
+      "flow": 9,
+      "type": "ASA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Fiberlogy ASA",
+      "source_flow": 11.0,
+      "flow": 10,
+      "type": "ASA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Fiberlogy ASA",
+      "source_flow": 11.0,
+      "flow": 11,
+      "type": "ASA",
+      "abrasive": false
+    }
+  },
+  "Fiberlogy BVOH": {
+    "0.25": {
+      "base": "Fiberlogy BVOH",
+      "source_flow": 4.0,
+      "flow": 1.5,
+      "type": "BVOH",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Fiberlogy BVOH",
+      "source_flow": 4.0,
+      "flow": 3,
+      "type": "BVOH",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Fiberlogy BVOH",
+      "source_flow": 4.0,
+      "flow": 4,
+      "type": "BVOH",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Fiberlogy BVOH",
+      "source_flow": 4.0,
+      "flow": 4.0,
+      "type": "BVOH",
+      "abrasive": false
+    }
+  },
+  "Fiberlogy CPE HT": {
+    "0.25": {
+      "base": "Fiberlogy CPE HT",
+      "source_flow": 8.0,
+      "flow": 4,
+      "type": "CPE",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Fiberlogy CPE HT",
+      "source_flow": 8.0,
+      "flow": 8,
+      "type": "CPE",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Fiberlogy CPE HT",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "CPE",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Fiberlogy CPE HT",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "CPE",
+      "abrasive": false
+    }
+  },
+  "Fiberlogy Easy ABS": {
+    "0.25": {
+      "base": "Fiberlogy Easy ABS",
+      "source_flow": 11.0,
+      "flow": 4,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Fiberlogy Easy ABS",
+      "source_flow": 11.0,
+      "flow": 9,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Fiberlogy Easy ABS",
+      "source_flow": 11.0,
+      "flow": 10,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Fiberlogy Easy ABS",
+      "source_flow": 11.0,
+      "flow": 11,
+      "type": "ABS",
+      "abrasive": false
+    }
+  },
+  "Fiberlogy Easy PET-G": {
+    "0.25": {
+      "base": "Fiberlogy Easy PET-G",
+      "source_flow": 8.0,
+      "flow": 4,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Fiberlogy Easy PET-G",
+      "source_flow": 8.0,
+      "flow": 8,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Fiberlogy Easy PET-G @0.6 nozzle",
+      "source_flow": 15.0,
+      "flow": 11,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Fiberlogy Easy PET-G",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    }
+  },
+  "Fiberlogy Easy PLA": {
+    "0.25": {
+      "base": "Fiberlogy Easy PLA",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Fiberlogy Easy PLA",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Fiberlogy Easy PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Fiberlogy Easy PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Fiberlogy FiberFlex 30D": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "Fiberlogy FiberFlex 30D",
+      "source_flow": 1.2,
+      "flow": 1.2,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Fiberlogy FiberFlex 30D",
+      "source_flow": 1.2,
+      "flow": 1.2,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Fiberlogy FiberFlex 30D",
+      "source_flow": 1.2,
+      "flow": 1.2,
+      "type": "FLEX",
+      "abrasive": false
+    }
+  },
+  "Fiberlogy FiberFlex 40D": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "Fiberlogy FiberFlex 40D",
+      "source_flow": 1.5,
+      "flow": 1.5,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Fiberlogy FiberFlex 40D",
+      "source_flow": 1.5,
+      "flow": 1.5,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Fiberlogy FiberFlex 40D",
+      "source_flow": 1.5,
+      "flow": 1.5,
+      "type": "FLEX",
+      "abrasive": false
+    }
+  },
+  "Fiberlogy FiberSatin": {
+    "0.25": {
+      "base": "Fiberlogy FiberSatin",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Fiberlogy FiberSatin",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Fiberlogy FiberSatin",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Fiberlogy FiberSatin",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Fiberlogy FiberSilk": {
+    "0.25": {
+      "base": "Fiberlogy FiberSilk",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Fiberlogy FiberSilk",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Fiberlogy FiberSilk",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Fiberlogy FiberSilk",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Fiberlogy FiberWood": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "Fiberlogy FiberWood",
+      "source_flow": 8.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Fiberlogy FiberWood",
+      "source_flow": 8.0,
+      "flow": 6,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Fiberlogy HD PLA": {
+    "0.25": {
+      "base": "Fiberlogy HD PLA",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Fiberlogy HD PLA",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Fiberlogy HD PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Fiberlogy HD PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Fiberlogy Impact PLA": {
+    "0.25": {
+      "base": "Fiberlogy Impact PLA",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Fiberlogy Impact PLA",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Fiberlogy Impact PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Fiberlogy Impact PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Fiberlogy MattFlex 40D": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "Fiberlogy MattFlex 40D",
+      "source_flow": 1.35,
+      "flow": 1.35,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Fiberlogy MattFlex 40D",
+      "source_flow": 1.35,
+      "flow": 1.35,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Fiberlogy MattFlex 40D",
+      "source_flow": 1.35,
+      "flow": 1.35,
+      "type": "FLEX",
+      "abrasive": false
+    }
+  },
+  "Fiberlogy Nylon PA12": {
+    "0.25": {
+      "base": "Fiberlogy Nylon PA12",
+      "source_flow": 6.0,
+      "flow": 2,
+      "type": "PA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Fiberlogy Nylon PA12",
+      "source_flow": 6.0,
+      "flow": 5,
+      "type": "PA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Fiberlogy Nylon PA12",
+      "source_flow": 6.0,
+      "flow": 6,
+      "type": "PA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Fiberlogy Nylon PA12",
+      "source_flow": 6.0,
+      "flow": 6.0,
+      "type": "PA",
+      "abrasive": false
+    }
+  },
+  "Fiberlogy Nylon PA12+CF15": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "Fiberlogy Nylon PA12+CF15",
+      "source_flow": 8.0,
+      "flow": 5,
+      "type": "PA",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "Fiberlogy Nylon PA12+CF15",
+      "source_flow": 8.0,
+      "flow": 6,
+      "type": "PA",
+      "abrasive": true
+    }
+  },
+  "Fiberlogy Nylon PA12+GF15": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "Fiberlogy Nylon PA12+GF15",
+      "source_flow": 8.0,
+      "flow": 5,
+      "type": "PA",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "Fiberlogy Nylon PA12+GF15",
+      "source_flow": 8.0,
+      "flow": 6,
+      "type": "PA",
+      "abrasive": true
+    }
+  },
+  "Fiberlogy PCTG": {
+    "0.25": {
+      "base": "Fiberlogy PCTG",
+      "source_flow": 8.0,
+      "flow": 4,
+      "type": "PCTG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Fiberlogy PCTG",
+      "source_flow": 8.0,
+      "flow": 8,
+      "type": "PCTG",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Fiberlogy PCTG",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PCTG",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Fiberlogy PCTG",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PCTG",
+      "abrasive": false
+    }
+  },
+  "Fiberlogy PLA Mineral": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "Fiberlogy PLA Mineral",
+      "source_flow": 10.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "Fiberlogy PLA Mineral",
+      "source_flow": 10.0,
+      "flow": 6,
+      "type": "PLA",
+      "abrasive": true
+    }
+  },
+  "Fiberlogy PP": {
+    "0.25": {
+      "base": "Fiberlogy PP",
+      "source_flow": 5.0,
+      "flow": 2,
+      "type": "PP",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Fiberlogy PP",
+      "source_flow": 5.0,
+      "flow": 5,
+      "type": "PP",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Fiberlogy PP",
+      "source_flow": 5.0,
+      "flow": 5.0,
+      "type": "PP",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Fiberlogy PP",
+      "source_flow": 5.0,
+      "flow": 5.0,
+      "type": "PP",
+      "abrasive": false
+    }
+  },
+  "Fiberon PPS-CF": {
+    "0.25": "specialized printer only",
+    "0.4": "specialized printer only",
+    "0.6": "specialized printer only",
+    "0.8": "specialized printer only"
+  },
+  "Fiberon PPS-GF": {
+    "0.25": "specialized printer only",
+    "0.4": "specialized printer only",
+    "0.6": "specialized printer only",
+    "0.8": "specialized printer only"
+  },
+  "Fiberthree F3 PA Pure Pro": {
+    "0.25": {
+      "base": "Fiberthree F3 PA Pure Pro",
+      "source_flow": 5.0,
+      "flow": 2,
+      "type": "PA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Fiberthree F3 PA Pure Pro",
+      "source_flow": 5.0,
+      "flow": 5,
+      "type": "PA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Fiberthree F3 PA Pure Pro",
+      "source_flow": 5.0,
+      "flow": 5.0,
+      "type": "PA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Fiberthree F3 PA Pure Pro",
+      "source_flow": 5.0,
+      "flow": 5.0,
+      "type": "PA",
+      "abrasive": false
+    }
+  },
+  "Fiberthree F3 PA-CF Pro": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "Fiberthree F3 PA-CF Pro",
+      "source_flow": 5.0,
+      "flow": 5,
+      "type": "PA",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "Fiberthree F3 PA-CF Pro",
+      "source_flow": 5.0,
+      "flow": 5.0,
+      "type": "PA",
+      "abrasive": true
+    }
+  },
+  "Fiberthree F3 PA-GF Pro": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "Fiberthree F3 PA-GF Pro",
+      "source_flow": 5.0,
+      "flow": 5,
+      "type": "PA",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "Fiberthree F3 PA-GF Pro",
+      "source_flow": 5.0,
+      "flow": 5.0,
+      "type": "PA",
+      "abrasive": true
+    }
+  },
+  "Fiberthree F3 PA-GF30 Pro": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "Fiberthree F3 PA-GF30 Pro",
+      "source_flow": 6.0,
+      "flow": 5,
+      "type": "PA",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "Fiberthree F3 PA-GF30 Pro",
+      "source_flow": 6.0,
+      "flow": 6,
+      "type": "PA",
+      "abrasive": true
+    }
+  },
+  "FilAr PETG": {
+    "0.25": {
+      "base": "FilAr PETG",
+      "source_flow": 0.0,
+      "flow": 4,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "FilAr PETG",
+      "source_flow": 0.0,
+      "flow": 8,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "FilAr PETG",
+      "source_flow": 0.0,
+      "flow": 11,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "FilAr PETG",
+      "source_flow": 0.0,
+      "flow": 13,
+      "type": "PETG",
+      "abrasive": false
+    }
+  },
+  "FilAr PLA": {
+    "0.25": {
+      "base": "FilAr PLA",
+      "source_flow": 0.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "FilAr PLA",
+      "source_flow": 0.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "FilAr PLA",
+      "source_flow": 0.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "FilAr PLA",
+      "source_flow": 0.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "FilAr PLA Mate": {
+    "0.25": {
+      "base": "FilAr PLA Mate",
+      "source_flow": 0.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "FilAr PLA Mate",
+      "source_flow": 0.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "FilAr PLA Mate",
+      "source_flow": 0.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "FilAr PLA Mate",
+      "source_flow": 0.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Filament PM ABS": {
+    "0.25": {
+      "base": "Filament PM ABS",
+      "source_flow": 11.0,
+      "flow": 4,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Filament PM ABS",
+      "source_flow": 11.0,
+      "flow": 9,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Filament PM ABS",
+      "source_flow": 11.0,
+      "flow": 10,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Filament PM ABS",
+      "source_flow": 11.0,
+      "flow": 11,
+      "type": "ABS",
+      "abrasive": false
+    }
+  },
+  "Filament PM ASA": {
+    "0.25": {
+      "base": "Filament PM ASA",
+      "source_flow": 11.0,
+      "flow": 4,
+      "type": "ASA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Filament PM ASA",
+      "source_flow": 11.0,
+      "flow": 9,
+      "type": "ASA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Filament PM ASA",
+      "source_flow": 11.0,
+      "flow": 10,
+      "type": "ASA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Filament PM ASA",
+      "source_flow": 11.0,
+      "flow": 11,
+      "type": "ASA",
+      "abrasive": false
+    }
+  },
+  "Filament PM CFJet": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "Filament PM CFJet",
+      "source_flow": 8.0,
+      "flow": 5,
+      "type": "PETG",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "Filament PM CFJet",
+      "source_flow": 8.0,
+      "flow": 6,
+      "type": "PETG",
+      "abrasive": true
+    }
+  },
+  "Filament PM FRJet": {
+    "0.25": {
+      "base": "Filament PM FRJet",
+      "source_flow": 10.0,
+      "flow": 4,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Filament PM FRJet",
+      "source_flow": 10.0,
+      "flow": 8,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Filament PM FRJet",
+      "source_flow": 10.0,
+      "flow": 10.0,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Filament PM FRJet",
+      "source_flow": 10.0,
+      "flow": 10.0,
+      "type": "PETG",
+      "abrasive": false
+    }
+  },
+  "Filament PM PA-CFJet": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "Filament PM PA-CFJet",
+      "source_flow": 5.0,
+      "flow": 5,
+      "type": "PA",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "Filament PM PA-CFJet",
+      "source_flow": 5.0,
+      "flow": 5.0,
+      "type": "PA",
+      "abrasive": true
+    }
+  },
+  "Filament PM PAJet": {
+    "0.25": {
+      "base": "Filament PM PAJet",
+      "source_flow": 7.0,
+      "flow": 2,
+      "type": "PA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Filament PM PAJet",
+      "source_flow": 7.0,
+      "flow": 5,
+      "type": "PA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Filament PM PAJet",
+      "source_flow": 7.0,
+      "flow": 6,
+      "type": "PA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Filament PM PAJet",
+      "source_flow": 7.0,
+      "flow": 7,
+      "type": "PA",
+      "abrasive": false
+    }
+  },
+  "Filament PM PC-ABS": {
+    "0.25": {
+      "base": "Filament PM PC-ABS",
+      "source_flow": 8.0,
+      "flow": 2,
+      "type": "PC",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Filament PM PC-ABS",
+      "source_flow": 8.0,
+      "flow": 5,
+      "type": "PC",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Filament PM PC-ABS",
+      "source_flow": 8.0,
+      "flow": 6,
+      "type": "PC",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Filament PM PC-ABS",
+      "source_flow": 8.0,
+      "flow": 7,
+      "type": "PC",
+      "abrasive": false
+    }
+  },
+  "Filament PM PETG": {
+    "0.25": {
+      "base": "Filament PM PETG",
+      "source_flow": 8.0,
+      "flow": 4,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Filament PM PETG",
+      "source_flow": 8.0,
+      "flow": 8,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Filament PM PETG @0.6 nozzle",
+      "source_flow": 15.0,
+      "flow": 11,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Filament PM PETG",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    }
+  },
+  "Filament PM PLA": {
+    "0.25": {
+      "base": "Filament PM PLA",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Filament PM PLA",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Filament PM PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Filament PM PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Filament PM PLA+": {
+    "0.25": {
+      "base": "Filament PM PLA+",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Filament PM PLA+",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Filament PM PLA+",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Filament PM PLA+",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Filament PM PPJet": {
+    "0.25": {
+      "base": "Filament PM PPJet",
+      "source_flow": 3.0,
+      "flow": 2,
+      "type": "PP",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Filament PM PPJet",
+      "source_flow": 3.0,
+      "flow": 3.0,
+      "type": "PP",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Filament PM PPJet",
+      "source_flow": 3.0,
+      "flow": 3.0,
+      "type": "PP",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Filament PM PPJet",
+      "source_flow": 3.0,
+      "flow": 3.0,
+      "type": "PP",
+      "abrasive": false
+    }
+  },
+  "Filament PM TPE88 RubberJet": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "Filament PM TPE88 RubberJet",
+      "source_flow": 3.0,
+      "flow": 2.4,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Filament PM TPE88 RubberJet",
+      "source_flow": 3.0,
+      "flow": 3.0,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Filament PM TPE88 RubberJet",
+      "source_flow": 3.0,
+      "flow": 3.0,
+      "type": "FLEX",
+      "abrasive": false
+    }
+  },
+  "Filamentworld ABS": {
+    "0.25": {
+      "base": "Filamentworld ABS",
+      "source_flow": 11.0,
+      "flow": 4,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Filamentworld ABS",
+      "source_flow": 11.0,
+      "flow": 9,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Filamentworld ABS",
+      "source_flow": 11.0,
+      "flow": 10,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Filamentworld ABS",
+      "source_flow": 11.0,
+      "flow": 11,
+      "type": "ABS",
+      "abrasive": false
+    }
+  },
+  "Filamentworld PETG": {
+    "0.25": {
+      "base": "Filamentworld PETG",
+      "source_flow": 8.0,
+      "flow": 4,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Filamentworld PETG",
+      "source_flow": 8.0,
+      "flow": 8,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Filamentworld PETG",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Filamentworld PETG",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    }
+  },
+  "Filamentworld PLA": {
+    "0.25": {
+      "base": "Filamentworld PLA",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Filamentworld PLA",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Filamentworld PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Filamentworld PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Filatech ABS": {
+    "0.25": {
+      "base": "Filatech ABS",
+      "source_flow": 11.0,
+      "flow": 4,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Filatech ABS",
+      "source_flow": 11.0,
+      "flow": 9,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Filatech ABS",
+      "source_flow": 11.0,
+      "flow": 10,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Filatech ABS",
+      "source_flow": 11.0,
+      "flow": 11,
+      "type": "ABS",
+      "abrasive": false
+    }
+  },
+  "Filatech FilaCarbon": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "Filatech FilaCarbon",
+      "source_flow": 11.0,
+      "flow": 5,
+      "type": "ABS",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "Filatech FilaCarbon",
+      "source_flow": 11.0,
+      "flow": 6,
+      "type": "ABS",
+      "abrasive": true
+    }
+  },
+  "Filatech FilaFlex30": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "Filatech FilaFlex30",
+      "source_flow": 2.5,
+      "flow": 2.4,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Filatech FilaFlex30",
+      "source_flow": 2.5,
+      "flow": 2.5,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Filatech FilaFlex30",
+      "source_flow": 2.5,
+      "flow": 2.5,
+      "type": "FLEX",
+      "abrasive": false
+    }
+  },
+  "Filatech FilaFlex40": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "Filatech FilaFlex40",
+      "source_flow": 2.5,
+      "flow": 2.4,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Filatech FilaFlex40",
+      "source_flow": 2.5,
+      "flow": 2.5,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Filatech FilaFlex40",
+      "source_flow": 2.5,
+      "flow": 2.5,
+      "type": "FLEX",
+      "abrasive": false
+    }
+  },
+  "Filatech FilaFlex55": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "Filatech FilaFlex55",
+      "source_flow": 2.5,
+      "flow": 2.4,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Filatech FilaFlex55",
+      "source_flow": 2.5,
+      "flow": 2.5,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Filatech FilaFlex55",
+      "source_flow": 2.5,
+      "flow": 2.5,
+      "type": "FLEX",
+      "abrasive": false
+    }
+  },
+  "Filatech FilaFlexible30": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "Filatech FilaFlexible30",
+      "source_flow": 2.5,
+      "flow": 2.4,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Filatech FilaFlexible30",
+      "source_flow": 2.5,
+      "flow": 2.5,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Filatech FilaFlexible30",
+      "source_flow": 2.5,
+      "flow": 2.5,
+      "type": "FLEX",
+      "abrasive": false
+    }
+  },
+  "Filatech FilaFlexible40": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "Filatech FilaFlexible40",
+      "source_flow": 2.5,
+      "flow": 2.4,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Filatech FilaFlexible40",
+      "source_flow": 2.5,
+      "flow": 2.5,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Filatech FilaFlexible40",
+      "source_flow": 2.5,
+      "flow": 2.5,
+      "type": "FLEX",
+      "abrasive": false
+    }
+  },
+  "Filatech FilaFlexible55": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "Filatech FilaFlexible55",
+      "source_flow": 2.5,
+      "flow": 2.4,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Filatech FilaFlexible55",
+      "source_flow": 2.5,
+      "flow": 2.5,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Filatech FilaFlexible55",
+      "source_flow": 2.5,
+      "flow": 2.5,
+      "type": "FLEX",
+      "abrasive": false
+    }
+  },
+  "Filatech FilaPLA": {
+    "0.25": {
+      "base": "Filatech FilaPLA",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Filatech FilaPLA",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Filatech FilaPLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Filatech FilaPLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Filatech FilaTough": {
+    "0.25": {
+      "base": "Filatech FilaTough",
+      "source_flow": 11.0,
+      "flow": 4,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Filatech FilaTough",
+      "source_flow": 11.0,
+      "flow": 9,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Filatech FilaTough",
+      "source_flow": 11.0,
+      "flow": 10,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Filatech FilaTough",
+      "source_flow": 11.0,
+      "flow": 11,
+      "type": "ABS",
+      "abrasive": false
+    }
+  },
+  "Filatech HIPS": {
+    "0.25": {
+      "base": "Filatech HIPS",
+      "source_flow": 11.0,
+      "flow": 4,
+      "type": "HIPS",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Filatech HIPS",
+      "source_flow": 11.0,
+      "flow": 9,
+      "type": "HIPS",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Filatech HIPS",
+      "source_flow": 11.0,
+      "flow": 10,
+      "type": "HIPS",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Filatech HIPS",
+      "source_flow": 11.0,
+      "flow": 11,
+      "type": "HIPS",
+      "abrasive": false
+    }
+  },
+  "Filatech PA": {
+    "0.25": {
+      "base": "Filatech PA",
+      "source_flow": 8.0,
+      "flow": 2,
+      "type": "PA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Filatech PA",
+      "source_flow": 8.0,
+      "flow": 5,
+      "type": "PA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Filatech PA",
+      "source_flow": 8.0,
+      "flow": 6,
+      "type": "PA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Filatech PA",
+      "source_flow": 8.0,
+      "flow": 7,
+      "type": "PA",
+      "abrasive": false
+    }
+  },
+  "Filatech PC": {
+    "0.25": {
+      "base": "Filatech PC",
+      "source_flow": 8.0,
+      "flow": 2,
+      "type": "PC",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Filatech PC",
+      "source_flow": 8.0,
+      "flow": 5,
+      "type": "PC",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Filatech PC",
+      "source_flow": 8.0,
+      "flow": 6,
+      "type": "PC",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Filatech PC",
+      "source_flow": 8.0,
+      "flow": 7,
+      "type": "PC",
+      "abrasive": false
+    }
+  },
+  "Filatech PC-ABS": {
+    "0.25": {
+      "base": "Filatech PC-ABS",
+      "source_flow": 8.0,
+      "flow": 2,
+      "type": "PC",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Filatech PC-ABS",
+      "source_flow": 8.0,
+      "flow": 5,
+      "type": "PC",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Filatech PC-ABS",
+      "source_flow": 8.0,
+      "flow": 6,
+      "type": "PC",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Filatech PC-ABS",
+      "source_flow": 8.0,
+      "flow": 7,
+      "type": "PC",
+      "abrasive": false
+    }
+  },
+  "Filatech PETG": {
+    "0.25": {
+      "base": "Filatech PETG",
+      "source_flow": 8.0,
+      "flow": 4,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Filatech PETG",
+      "source_flow": 8.0,
+      "flow": 8,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Filatech PETG",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Filatech PETG",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    }
+  },
+  "Filatech PLA": {
+    "0.25": {
+      "base": "Filatech PLA",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Filatech PLA",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Filatech PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Filatech PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Filatech PLA+": {
+    "0.25": {
+      "base": "Filatech PLA+",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Filatech PLA+",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Filatech PLA+",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Filatech PLA+",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Filatech TPU": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "Filatech TPU",
+      "source_flow": 2.5,
+      "flow": 2.4,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Filatech TPU",
+      "source_flow": 2.5,
+      "flow": 2.5,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Filatech TPU",
+      "source_flow": 2.5,
+      "flow": 2.5,
+      "type": "FLEX",
+      "abrasive": false
+    }
+  },
+  "Filatech Wood-PLA": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "Filatech Wood-PLA",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Filatech Wood-PLA",
+      "source_flow": 15.0,
+      "flow": 6,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Fillamentum ABS": {
+    "0.25": {
+      "base": "Fillamentum ABS",
+      "source_flow": 11.0,
+      "flow": 4,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Fillamentum ABS",
+      "source_flow": 11.0,
+      "flow": 9,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Fillamentum ABS",
+      "source_flow": 11.0,
+      "flow": 10,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Fillamentum ABS",
+      "source_flow": 11.0,
+      "flow": 11,
+      "type": "ABS",
+      "abrasive": false
+    }
+  },
+  "Fillamentum ASA": {
+    "0.25": {
+      "base": "Fillamentum ASA",
+      "source_flow": 11.0,
+      "flow": 4,
+      "type": "ASA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Fillamentum ASA",
+      "source_flow": 11.0,
+      "flow": 9,
+      "type": "ASA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Fillamentum ASA",
+      "source_flow": 11.0,
+      "flow": 10,
+      "type": "ASA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Fillamentum ASA",
+      "source_flow": 11.0,
+      "flow": 11,
+      "type": "ASA",
+      "abrasive": false
+    }
+  },
+  "Fillamentum CPE": {
+    "0.25": {
+      "base": "Fillamentum CPE",
+      "source_flow": 8.0,
+      "flow": 4,
+      "type": "CPE",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Fillamentum CPE",
+      "source_flow": 8.0,
+      "flow": 8,
+      "type": "CPE",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Fillamentum CPE",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "CPE",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Fillamentum CPE",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "CPE",
+      "abrasive": false
+    }
+  },
+  "Fillamentum Flexfill 92A": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "Fillamentum Flexfill 92A",
+      "source_flow": 1.2,
+      "flow": 1.2,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Fillamentum Flexfill 92A",
+      "source_flow": 1.2,
+      "flow": 1.2,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Fillamentum Flexfill 92A",
+      "source_flow": 1.2,
+      "flow": 1.2,
+      "type": "FLEX",
+      "abrasive": false
+    }
+  },
+  "Fillamentum Flexfill 98A": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "Fillamentum Flexfill 98A",
+      "source_flow": 1.35,
+      "flow": 1.35,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Fillamentum Flexfill 98A",
+      "source_flow": 1.35,
+      "flow": 1.35,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Fillamentum Flexfill 98A",
+      "source_flow": 1.35,
+      "flow": 1.35,
+      "type": "FLEX",
+      "abrasive": false
+    }
+  },
+  "Fillamentum Nylon FX256": {
+    "0.25": {
+      "base": "Fillamentum Nylon FX256",
+      "source_flow": 6.0,
+      "flow": 2,
+      "type": "PA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Fillamentum Nylon FX256",
+      "source_flow": 6.0,
+      "flow": 5,
+      "type": "PA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Fillamentum Nylon FX256",
+      "source_flow": 6.0,
+      "flow": 6,
+      "type": "PA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Fillamentum Nylon FX256",
+      "source_flow": 6.0,
+      "flow": 6.0,
+      "type": "PA",
+      "abrasive": false
+    }
+  },
+  "Fillamentum PLA": {
+    "0.25": {
+      "base": "Fillamentum PLA",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Fillamentum PLA",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Fillamentum PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Fillamentum PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Fillamentum Timberfill": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "Fillamentum Timberfill",
+      "source_flow": 10.0,
+      "flow": 10.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Fillamentum Timberfill",
+      "source_flow": 10.0,
+      "flow": 10.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Fillamentum Timberfill",
+      "source_flow": 10.0,
+      "flow": 10.0,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Floreon3D PLA": {
+    "0.25": {
+      "base": "Floreon3D PLA",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Floreon3D PLA",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Floreon3D PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Floreon3D PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "FormFutura Centaur PP": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "FormFutura Centaur PP",
+      "source_flow": 4.0,
+      "flow": 4.0,
+      "type": "PP",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "FormFutura Centaur PP",
+      "source_flow": 4.0,
+      "flow": 4.0,
+      "type": "PP",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "FormFutura Centaur PP",
+      "source_flow": 4.0,
+      "flow": 4.0,
+      "type": "PP",
+      "abrasive": false
+    }
+  },
+  "Generic ABS": {
+    "0.25": {
+      "base": "Generic ABS",
+      "source_flow": 11.0,
+      "flow": 4,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Generic ABS",
+      "source_flow": 11.0,
+      "flow": 9,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Generic ABS",
+      "source_flow": 11.0,
+      "flow": 10,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Generic ABS @0.8 nozzle",
+      "source_flow": 15.0,
+      "flow": 11,
+      "type": "ABS",
+      "abrasive": false
+    }
+  },
+  "Generic ASA": {
+    "0.25": "specialized printer only",
+    "0.4": "specialized printer only",
+    "0.6": "specialized printer only",
+    "0.8": "specialized printer only"
+  },
+  "Generic FLEX": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "Generic FLEX",
+      "source_flow": 1.2,
+      "flow": 1.2,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Generic FLEX",
+      "source_flow": 1.2,
+      "flow": 1.2,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Generic FLEX @0.8 nozzle",
+      "source_flow": 4.3,
+      "flow": 3.6,
+      "type": "FLEX",
+      "abrasive": false
+    }
+  },
+  "Generic HIPS": {
+    "0.25": {
+      "base": "Generic HIPS",
+      "source_flow": 11.0,
+      "flow": 4,
+      "type": "HIPS",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Generic HIPS",
+      "source_flow": 11.0,
+      "flow": 9,
+      "type": "HIPS",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Generic HIPS",
+      "source_flow": 11.0,
+      "flow": 10,
+      "type": "HIPS",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Generic HIPS @0.8 nozzle",
+      "source_flow": 15.0,
+      "flow": 11,
+      "type": "HIPS",
+      "abrasive": false
+    }
+  },
+  "Generic PETG": {
+    "0.25": {
+      "base": "Generic PETG",
+      "source_flow": 8.0,
+      "flow": 4,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Generic PETG",
+      "source_flow": 8.0,
+      "flow": 8,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Generic PETG",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Generic PETG @0.8 nozzle",
+      "source_flow": 20.0,
+      "flow": 13,
+      "type": "PETG",
+      "abrasive": false
+    }
+  },
+  "Generic PLA": {
+    "0.25": {
+      "base": "Generic PLA",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Generic PLA",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Generic PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Generic PLA @0.8 nozzle",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Generic PLA Silk": {
+    "0.25": {
+      "base": "Generic PLA Silk @MK4S",
+      "source_flow": 7.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Generic PLA Silk @MK4S",
+      "source_flow": 7.0,
+      "flow": 7.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Generic PLA Silk @MK4S 0.6",
+      "source_flow": 9.0,
+      "flow": 9.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Generic PLA Silk @0.8 nozzle",
+      "source_flow": 12.0,
+      "flow": 12.0,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Generic PVA": {
+    "0.25": "specialized printer only",
+    "0.4": {
+      "base": "Generic PVA @COREONEINDX HF0.4",
+      "source_flow": 4.0,
+      "flow": 3,
+      "type": "PVA",
+      "abrasive": false
+    },
+    "0.6": "specialized printer only",
+    "0.8": "specialized printer only"
+  },
+  "Hatchbox ABS": {
+    "0.25": {
+      "base": "Hatchbox ABS",
+      "source_flow": 11.0,
+      "flow": 4,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Hatchbox ABS",
+      "source_flow": 11.0,
+      "flow": 9,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Hatchbox ABS",
+      "source_flow": 11.0,
+      "flow": 10,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Hatchbox ABS",
+      "source_flow": 11.0,
+      "flow": 11,
+      "type": "ABS",
+      "abrasive": false
+    }
+  },
+  "Hatchbox PLA": {
+    "0.25": {
+      "base": "Hatchbox PLA",
+      "source_flow": 13.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Hatchbox PLA",
+      "source_flow": 13.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Hatchbox PLA",
+      "source_flow": 13.0,
+      "flow": 13.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Hatchbox PLA",
+      "source_flow": 13.0,
+      "flow": 13.0,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Jessie PETG": {
+    "0.25": {
+      "base": "Jessie PETG",
+      "source_flow": 7.0,
+      "flow": 4,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Jessie PETG",
+      "source_flow": 7.0,
+      "flow": 7.0,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Jessie PETG",
+      "source_flow": 7.0,
+      "flow": 7.0,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Jessie PETG",
+      "source_flow": 7.0,
+      "flow": 7.0,
+      "type": "PETG",
+      "abrasive": false
+    }
+  },
+  "Jessie PLA": {
+    "0.25": {
+      "base": "Jessie PLA",
+      "source_flow": 12.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Jessie PLA",
+      "source_flow": 12.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Jessie PLA",
+      "source_flow": 12.0,
+      "flow": 12.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Jessie PLA",
+      "source_flow": 12.0,
+      "flow": 12.0,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Kimya ABS Carbon": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "Kimya ABS Carbon",
+      "source_flow": 6.0,
+      "flow": 5,
+      "type": "ABS",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "Kimya ABS Carbon",
+      "source_flow": 6.0,
+      "flow": 6,
+      "type": "ABS",
+      "abrasive": true
+    }
+  },
+  "Kimya ABS Kevlar": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "Kimya ABS Kevlar",
+      "source_flow": 6.0,
+      "flow": 5,
+      "type": "ABS",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "Kimya ABS Kevlar",
+      "source_flow": 6.0,
+      "flow": 6,
+      "type": "ABS",
+      "abrasive": true
+    }
+  },
+  "Kimya PEBA-S": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "Kimya PEBA-S",
+      "source_flow": 6.5,
+      "flow": 2.4,
+      "type": "PEBA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Kimya PEBA-S",
+      "source_flow": 6.5,
+      "flow": 3.2,
+      "type": "PEBA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Kimya PEBA-S",
+      "source_flow": 6.5,
+      "flow": 3.6,
+      "type": "PEBA",
+      "abrasive": false
+    }
+  },
+  "Kimya PETG Carbon": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "Kimya PETG Carbon",
+      "source_flow": 6.0,
+      "flow": 5,
+      "type": "PETG",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "Kimya PETG Carbon",
+      "source_flow": 6.0,
+      "flow": 6,
+      "type": "PETG",
+      "abrasive": true
+    }
+  },
+  "NinjaTek Cheetah TPU": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "NinjaTek Cheetah TPU",
+      "source_flow": 4.0,
+      "flow": 2.4,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "NinjaTek Cheetah TPU",
+      "source_flow": 4.0,
+      "flow": 3.2,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "NinjaTek Cheetah TPU",
+      "source_flow": 4.0,
+      "flow": 3.6,
+      "type": "FLEX",
+      "abrasive": false
+    }
+  },
+  "NinjaTek NinjaFlex TPU": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "NinjaTek NinjaFlex TPU",
+      "source_flow": 1.2,
+      "flow": 1.2,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "NinjaTek NinjaFlex TPU",
+      "source_flow": 1.2,
+      "flow": 1.2,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "NinjaTek NinjaFlex TPU",
+      "source_flow": 1.2,
+      "flow": 1.2,
+      "type": "FLEX",
+      "abrasive": false
+    }
+  },
+  "Numakers ABS": {
+    "0.25": {
+      "base": "Numakers ABS",
+      "source_flow": 11.0,
+      "flow": 4,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Numakers ABS",
+      "source_flow": 11.0,
+      "flow": 9,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Numakers ABS",
+      "source_flow": 11.0,
+      "flow": 10,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Numakers ABS",
+      "source_flow": 11.0,
+      "flow": 11,
+      "type": "ABS",
+      "abrasive": false
+    }
+  },
+  "Numakers ASA": {
+    "0.25": {
+      "base": "Numakers ASA",
+      "source_flow": 11.0,
+      "flow": 4,
+      "type": "ASA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Numakers ASA",
+      "source_flow": 11.0,
+      "flow": 9,
+      "type": "ASA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Numakers ASA",
+      "source_flow": 11.0,
+      "flow": 10,
+      "type": "ASA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Numakers ASA",
+      "source_flow": 11.0,
+      "flow": 11,
+      "type": "ASA",
+      "abrasive": false
+    }
+  },
+  "Numakers PETG-HS": {
+    "0.25": {
+      "base": "Numakers PETG-HS",
+      "source_flow": 12.0,
+      "flow": 4,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Numakers PETG-HS",
+      "source_flow": 12.0,
+      "flow": 8,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Numakers PETG-HS",
+      "source_flow": 12.0,
+      "flow": 11,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Numakers PETG-HS",
+      "source_flow": 12.0,
+      "flow": 12.0,
+      "type": "PETG",
+      "abrasive": false
+    }
+  },
+  "Numakers PLA Matte": {
+    "0.25": {
+      "base": "Numakers PLA Matte",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Numakers PLA Matte",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Numakers PLA Matte",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Numakers PLA Matte",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Numakers PLA Silk": {
+    "0.25": {
+      "base": "Numakers PLA Silk",
+      "source_flow": 7.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Numakers PLA Silk",
+      "source_flow": 7.0,
+      "flow": 7.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Numakers PLA Silk",
+      "source_flow": 7.0,
+      "flow": 7.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Numakers PLA Silk",
+      "source_flow": 7.0,
+      "flow": 7.0,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Numakers PLA Wood": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "Numakers PLA Wood",
+      "source_flow": 10.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Numakers PLA Wood",
+      "source_flow": 10.0,
+      "flow": 6,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Numakers PLA+": {
+    "0.25": {
+      "base": "Numakers PLA+",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Numakers PLA+",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Numakers PLA+",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Numakers PLA+",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Numakers PLA-CF": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "Numakers PLA-CF",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "Numakers PLA-CF",
+      "source_flow": 15.0,
+      "flow": 6,
+      "type": "PLA",
+      "abrasive": true
+    }
+  },
+  "Overture High Speed TPU": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "Overture High Speed TPU",
+      "source_flow": 4.0,
+      "flow": 2.4,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Overture High Speed TPU",
+      "source_flow": 4.0,
+      "flow": 3.2,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Overture High Speed TPU",
+      "source_flow": 4.0,
+      "flow": 3.6,
+      "type": "FLEX",
+      "abrasive": false
+    }
+  },
+  "Overture PETG": {
+    "0.25": {
+      "base": "Overture PETG",
+      "source_flow": 8.0,
+      "flow": 4,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Overture PETG",
+      "source_flow": 8.0,
+      "flow": 8,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Overture PETG",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Overture PETG",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    }
+  },
+  "Overture PLA": {
+    "0.25": {
+      "base": "Overture PLA",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Overture PLA",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Overture PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Overture PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Polymaker PC-Max": {
+    "0.25": {
+      "base": "Polymaker PC-Max",
+      "source_flow": 8.0,
+      "flow": 2,
+      "type": "PC",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Polymaker PC-Max",
+      "source_flow": 8.0,
+      "flow": 5,
+      "type": "PC",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Polymaker PC-Max",
+      "source_flow": 8.0,
+      "flow": 6,
+      "type": "PC",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Polymaker PC-Max",
+      "source_flow": 8.0,
+      "flow": 7,
+      "type": "PC",
+      "abrasive": false
+    }
+  },
+  "Polymaker PolyDissolve S1": {
+    "0.25": {
+      "base": "Polymaker PolyDissolve S1",
+      "source_flow": 4.0,
+      "flow": 1.5,
+      "type": "PVA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Polymaker PolyDissolve S1",
+      "source_flow": 4.0,
+      "flow": 3,
+      "type": "PVA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Polymaker PolyDissolve S1",
+      "source_flow": 4.0,
+      "flow": 4,
+      "type": "PVA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Polymaker PolyDissolve S1",
+      "source_flow": 4.0,
+      "flow": 4.0,
+      "type": "PVA",
+      "abrasive": false
+    }
+  },
+  "Polymaker PolyTerra PLA": {
+    "0.25": {
+      "base": "Polymaker PolyTerra PLA",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Polymaker PolyTerra PLA",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Polymaker PolyTerra PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Polymaker PolyTerra PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "PrimaSelect PVA+": {
+    "0.25": {
+      "base": "PrimaSelect PVA+",
+      "source_flow": 3.8,
+      "flow": 1.5,
+      "type": "PVA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "PrimaSelect PVA+",
+      "source_flow": 3.8,
+      "flow": 3,
+      "type": "PVA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "PrimaSelect PVA+",
+      "source_flow": 3.8,
+      "flow": 3.8,
+      "type": "PVA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "PrimaSelect PVA+",
+      "source_flow": 3.8,
+      "flow": 3.8,
+      "type": "PVA",
+      "abrasive": false
+    }
+  },
+  "Print With Smile ABS": {
+    "0.25": {
+      "base": "Print With Smile ABS",
+      "source_flow": 11.0,
+      "flow": 4,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Print With Smile ABS",
+      "source_flow": 11.0,
+      "flow": 9,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Print With Smile ABS",
+      "source_flow": 11.0,
+      "flow": 10,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Print With Smile ABS",
+      "source_flow": 11.0,
+      "flow": 11,
+      "type": "ABS",
+      "abrasive": false
+    }
+  },
+  "Print With Smile ASA": {
+    "0.25": {
+      "base": "Print With Smile ASA",
+      "source_flow": 11.0,
+      "flow": 4,
+      "type": "ASA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Print With Smile ASA",
+      "source_flow": 11.0,
+      "flow": 9,
+      "type": "ASA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Print With Smile ASA",
+      "source_flow": 11.0,
+      "flow": 10,
+      "type": "ASA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Print With Smile ASA",
+      "source_flow": 11.0,
+      "flow": 11,
+      "type": "ASA",
+      "abrasive": false
+    }
+  },
+  "Print With Smile PETG": {
+    "0.25": {
+      "base": "Print With Smile PETG",
+      "source_flow": 8.0,
+      "flow": 4,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Print With Smile PETG",
+      "source_flow": 8.0,
+      "flow": 8,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Print With Smile PETG",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Print With Smile PETG",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    }
+  },
+  "Print With Smile PETG CF": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "Print With Smile PETG CF",
+      "source_flow": 5.0,
+      "flow": 5,
+      "type": "PETG",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "Print With Smile PETG CF",
+      "source_flow": 5.0,
+      "flow": 5.0,
+      "type": "PETG",
+      "abrasive": true
+    }
+  },
+  "Print With Smile PLA": {
+    "0.25": {
+      "base": "Print With Smile PLA",
+      "source_flow": 12.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Print With Smile PLA",
+      "source_flow": 12.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Print With Smile PLA",
+      "source_flow": 12.0,
+      "flow": 12.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Print With Smile PLA",
+      "source_flow": 12.0,
+      "flow": 12.0,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Print With Smile TPU96A": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "Print With Smile TPU96A",
+      "source_flow": 1.35,
+      "flow": 1.35,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Print With Smile TPU96A",
+      "source_flow": 1.35,
+      "flow": 1.35,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Print With Smile TPU96A",
+      "source_flow": 1.35,
+      "flow": 1.35,
+      "type": "FLEX",
+      "abrasive": false
+    }
+  },
+  "Prusa ABS": {
+    "0.25": {
+      "base": "Prusa ABS",
+      "source_flow": 11.0,
+      "flow": 4,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Prusa ABS",
+      "source_flow": 11.0,
+      "flow": 9,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Prusa ABS",
+      "source_flow": 11.0,
+      "flow": 10,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Prusa ABS @0.8 nozzle",
+      "source_flow": 15.0,
+      "flow": 11,
+      "type": "ABS",
+      "abrasive": false
+    }
+  },
+  "Prusa HIPS": {
+    "0.25": {
+      "base": "Prusa HIPS",
+      "source_flow": 11.0,
+      "flow": 4,
+      "type": "HIPS",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Prusa HIPS",
+      "source_flow": 11.0,
+      "flow": 9,
+      "type": "HIPS",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Prusa HIPS",
+      "source_flow": 11.0,
+      "flow": 10,
+      "type": "HIPS",
+      "abrasive": false
+    },
+    "0.8": "nozzle restriction"
+  },
+  "Prusa PETG": {
+    "0.25": {
+      "base": "Prusa PETG",
+      "source_flow": 8.0,
+      "flow": 4,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Prusa PETG",
+      "source_flow": 8.0,
+      "flow": 8,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Prusa PETG @0.6 nozzle",
+      "source_flow": 15.0,
+      "flow": 11,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Prusa PETG @0.8 nozzle",
+      "source_flow": 20.0,
+      "flow": 13,
+      "type": "PETG",
+      "abrasive": false
+    }
+  },
+  "Prusa PLA": {
+    "0.25": {
+      "base": "Prusa PLA",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Prusa PLA",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Prusa PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Prusa PLA @0.8 nozzle",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Prusament ASA": {
+    "0.25": {
+      "base": "Prusament ASA",
+      "source_flow": 11.0,
+      "flow": 4,
+      "type": "ASA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Prusament ASA",
+      "source_flow": 11.0,
+      "flow": 9,
+      "type": "ASA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Prusament ASA",
+      "source_flow": 11.0,
+      "flow": 10,
+      "type": "ASA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Prusament ASA @0.8 nozzle",
+      "source_flow": 15.0,
+      "flow": 11,
+      "type": "ASA",
+      "abrasive": false
+    }
+  },
+  "Prusament PA11": {
+    "0.25": "thermal requirements",
+    "0.4": "thermal requirements",
+    "0.6": "thermal requirements",
+    "0.8": "thermal requirements"
+  },
+  "Prusament PA11 Carbon Fiber": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "Prusament PA11 Carbon Fiber",
+      "source_flow": 6.5,
+      "flow": 5,
+      "type": "PA",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "Prusament PA11 Carbon Fiber @0.8 nozzle",
+      "source_flow": 11.0,
+      "flow": 6,
+      "type": "PA",
+      "abrasive": true
+    }
+  },
+  "Prusament PC Blend": {
+    "0.25": {
+      "base": "Prusament PC Blend",
+      "source_flow": 8.0,
+      "flow": 2,
+      "type": "PC",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Prusament PC Blend",
+      "source_flow": 8.0,
+      "flow": 5,
+      "type": "PC",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Prusament PC Blend",
+      "source_flow": 8.0,
+      "flow": 6,
+      "type": "PC",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Prusament PC Blend @0.8 nozzle",
+      "source_flow": 13.0,
+      "flow": 7,
+      "type": "PC",
+      "abrasive": false
+    }
+  },
+  "Prusament PC Blend Carbon Fiber": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "Prusament PC Blend Carbon Fiber",
+      "source_flow": 8.0,
+      "flow": 5,
+      "type": "PC",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "Prusament PC Blend Carbon Fiber @0.8 nozzle",
+      "source_flow": 13.0,
+      "flow": 6,
+      "type": "PC",
+      "abrasive": true
+    }
+  },
+  "Prusament PC Space Grade": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "Prusament PC Space Grade @XL 0.6",
+      "source_flow": 13.0,
+      "flow": 5,
+      "type": "PC",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "Prusament PC Space Grade @XL 0.8",
+      "source_flow": 18.0,
+      "flow": 6,
+      "type": "PC",
+      "abrasive": true
+    }
+  },
+  "Prusament PETG": {
+    "validated": true
+  },
+  "Prusament PETG Carbon Fiber": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "Prusament PETG Carbon Fiber @0.6 nozzle",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PETG",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "Prusament PETG Carbon Fiber @0.8 nozzle",
+      "source_flow": 20.0,
+      "flow": 6,
+      "type": "PETG",
+      "abrasive": true
+    }
+  },
+  "Prusament PETG ESD": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "Prusament PETG ESD @XL 0.6",
+      "source_flow": 17.0,
+      "flow": 5,
+      "type": "PETG",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "Prusament PETG ESD @XL 0.8",
+      "source_flow": 22.0,
+      "flow": 6,
+      "type": "PETG",
+      "abrasive": true
+    }
+  },
+  "Prusament PETG Magnetite 40%": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": "nozzle restriction",
+    "0.8": {
+      "base": "Prusament PETG Magnetite 40%",
+      "source_flow": 14.0,
+      "flow": 6,
+      "type": "PETG",
+      "abrasive": true
+    }
+  },
+  "Prusament PETG Ultraglow": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "Prusament PETG Ultraglow @0.6 nozzle",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PETG",
+      "abrasive": true
+    },
+    "0.8": "nozzle restriction"
+  },
+  "Prusament PETG V0": {
+    "0.25": {
+      "base": "Prusament PETG V0",
+      "source_flow": 8.0,
+      "flow": 4,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Prusament PETG V0",
+      "source_flow": 8.0,
+      "flow": 8,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Prusament PETG V0",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Prusament PETG V0",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    }
+  },
+  "Prusament PETG V0 certified": {
+    "0.25": {
+      "base": "Prusament PETG V0 certified",
+      "source_flow": 8.0,
+      "flow": 4,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Prusament PETG V0 certified",
+      "source_flow": 8.0,
+      "flow": 8,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Prusament PETG V0 certified",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Prusament PETG V0 certified",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    }
+  },
+  "Prusament PLA": {
+    "validated": true
+  },
+  "Prusament PLA Blend": {
+    "0.25": {
+      "base": "Prusament PLA Blend @MK4S",
+      "source_flow": 7.5,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Prusament PLA Blend @MK4S",
+      "source_flow": 7.5,
+      "flow": 7.5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Prusament PLA Blend @MK4S 0.6",
+      "source_flow": 9.0,
+      "flow": 9.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Prusament PLA Blend @0.8 nozzle",
+      "source_flow": 12.0,
+      "flow": 12.0,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Prusament PLA High Speed": {
+    "0.25": {
+      "base": "Prusament PLA High Speed @XL",
+      "source_flow": 17.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Prusament PLA High Speed @XL",
+      "source_flow": 17.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Prusament PLA High Speed @XL 0.6",
+      "source_flow": 19.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Prusament PLA High Speed @XL 0.8",
+      "source_flow": 21.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Prusament PLA Lightweight": {
+    "0.25": {
+      "base": "Prusament PLA Lightweight @XL",
+      "source_flow": 4.0,
+      "flow": 4.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Prusament PLA Lightweight @XL",
+      "source_flow": 4.0,
+      "flow": 4.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Prusament PLA Lightweight @XL 0.6",
+      "source_flow": 4.0,
+      "flow": 4.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Prusament PLA Lightweight @XL",
+      "source_flow": 4.0,
+      "flow": 4.0,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Prusament PP Carbon Fiber": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "Prusament PP Carbon Fiber",
+      "source_flow": 4.0,
+      "flow": 4.0,
+      "type": "PP",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "Prusament PP Carbon Fiber",
+      "source_flow": 4.0,
+      "flow": 4.0,
+      "type": "PP",
+      "abrasive": true
+    }
+  },
+  "Prusament PP Glass Fiber": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "Prusament PP Glass Fiber",
+      "source_flow": 5.0,
+      "flow": 5,
+      "type": "PP",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "Prusament PP Glass Fiber",
+      "source_flow": 5.0,
+      "flow": 5.0,
+      "type": "PP",
+      "abrasive": true
+    }
+  },
+  "Prusament PVB": {
+    "0.25": {
+      "base": "Prusament PVB",
+      "source_flow": 8.0,
+      "flow": 1.5,
+      "type": "PVB",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Prusament PVB",
+      "source_flow": 8.0,
+      "flow": 3,
+      "type": "PVB",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Prusament PVB",
+      "source_flow": 8.0,
+      "flow": 4,
+      "type": "PVB",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Prusament PVB @0.8 nozzle",
+      "source_flow": 15.0,
+      "flow": 4.5,
+      "type": "PVB",
+      "abrasive": false
+    }
+  },
+  "Prusament TPU 95A": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "Prusament TPU 95A @XL",
+      "source_flow": 2.0,
+      "flow": 2.0,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Prusament TPU 95A @XL 0.6",
+      "source_flow": 3.5,
+      "flow": 3.2,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Prusament TPU 95A @XL 0.8",
+      "source_flow": 8.0,
+      "flow": 3.6,
+      "type": "FLEX",
+      "abrasive": false
+    }
+  },
+  "Prusament Woodfill": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "Prusament Woodfill",
+      "source_flow": 10.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Prusament Woodfill",
+      "source_flow": 10.0,
+      "flow": 6,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Prusament rPLA": {
+    "0.25": {
+      "base": "Prusament rPLA",
+      "source_flow": 10.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Prusament rPLA",
+      "source_flow": 10.0,
+      "flow": 10.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Prusament rPLA",
+      "source_flow": 10.0,
+      "flow": 10.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Prusament rPLA",
+      "source_flow": 10.0,
+      "flow": 10.0,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "ROSA3D PETG Standard": {
+    "0.25": {
+      "base": "ROSA3D PETG Standard",
+      "source_flow": 8.0,
+      "flow": 4,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "ROSA3D PETG Standard",
+      "source_flow": 8.0,
+      "flow": 8,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "ROSA3D PETG Standard",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "ROSA3D PETG Standard",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    }
+  },
+  "ROSA3D PLA Silk": {
+    "0.25": {
+      "base": "ROSA3D PLA Silk",
+      "source_flow": 7.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "ROSA3D PLA Silk",
+      "source_flow": 7.0,
+      "flow": 7.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "ROSA3D PLA Silk",
+      "source_flow": 7.0,
+      "flow": 7.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "ROSA3D PLA Silk",
+      "source_flow": 7.0,
+      "flow": 7.0,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "ROSA3D PLA Starter": {
+    "0.25": {
+      "base": "ROSA3D PLA Starter",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "ROSA3D PLA Starter",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "ROSA3D PLA Starter",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "ROSA3D PLA Starter",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "SainSmart TPU": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "SainSmart TPU",
+      "source_flow": 2.5,
+      "flow": 2.4,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "SainSmart TPU",
+      "source_flow": 2.5,
+      "flow": 2.5,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "SainSmart TPU",
+      "source_flow": 2.5,
+      "flow": 2.5,
+      "type": "FLEX",
+      "abrasive": false
+    }
+  },
+  "SemiFlex": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "SemiFlex",
+      "source_flow": 1.35,
+      "flow": 1.35,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "SemiFlex",
+      "source_flow": 1.35,
+      "flow": 1.35,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "SemiFlex",
+      "source_flow": 1.35,
+      "flow": 1.35,
+      "type": "FLEX",
+      "abrasive": false
+    }
+  },
+  "Siraya Tech PPA-CF": {
+    "0.25": "specialized printer only",
+    "0.4": "specialized printer only",
+    "0.6": "specialized printer only",
+    "0.8": "specialized printer only"
+  },
+  "Smartfil Wood": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "Smartfil Wood",
+      "source_flow": 9.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Smartfil Wood",
+      "source_flow": 9.0,
+      "flow": 6,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Spectrum ASA 275": {
+    "0.25": {
+      "base": "Spectrum ASA 275",
+      "source_flow": 11.0,
+      "flow": 4,
+      "type": "ASA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Spectrum ASA 275",
+      "source_flow": 11.0,
+      "flow": 9,
+      "type": "ASA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Spectrum ASA 275",
+      "source_flow": 11.0,
+      "flow": 10,
+      "type": "ASA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Spectrum ASA 275",
+      "source_flow": 11.0,
+      "flow": 11,
+      "type": "ASA",
+      "abrasive": false
+    }
+  },
+  "Spectrum ASA Kevlar": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "Spectrum ASA Kevlar",
+      "source_flow": 11.0,
+      "flow": 5,
+      "type": "ASA",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "Spectrum ASA Kevlar",
+      "source_flow": 11.0,
+      "flow": 6,
+      "type": "ASA",
+      "abrasive": true
+    }
+  },
+  "Spectrum GreenyHT": {
+    "0.25": {
+      "base": "Spectrum GreenyHT",
+      "source_flow": 8.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Spectrum GreenyHT",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Spectrum GreenyHT",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Spectrum GreenyHT",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Spectrum PCTG": {
+    "0.25": {
+      "base": "Spectrum PCTG",
+      "source_flow": 8.0,
+      "flow": 4,
+      "type": "PCTG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Spectrum PCTG",
+      "source_flow": 8.0,
+      "flow": 8,
+      "type": "PCTG",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Spectrum PCTG",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PCTG",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Spectrum PCTG",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PCTG",
+      "abrasive": false
+    }
+  },
+  "Spectrum PETG HT100": {
+    "0.25": {
+      "base": "Spectrum PETG HT100",
+      "source_flow": 8.0,
+      "flow": 4,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Spectrum PETG HT100",
+      "source_flow": 8.0,
+      "flow": 8,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Spectrum PETG HT100",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Spectrum PETG HT100",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    }
+  },
+  "Spectrum PETG Matt": {
+    "0.25": {
+      "base": "Spectrum PETG Matt",
+      "source_flow": 8.0,
+      "flow": 4,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Spectrum PETG Matt",
+      "source_flow": 8.0,
+      "flow": 8,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Spectrum PETG Matt",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Spectrum PETG Matt",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    }
+  },
+  "Spectrum PLA": {
+    "0.25": {
+      "base": "Spectrum PLA",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Spectrum PLA",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Spectrum PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Spectrum PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Spectrum PLA PRO": {
+    "0.25": {
+      "base": "Spectrum PLA PRO",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Spectrum PLA PRO",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Spectrum PLA PRO",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Spectrum PLA PRO",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Spectrum Tough PLA": {
+    "0.25": {
+      "base": "Spectrum Tough PLA",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Spectrum Tough PLA",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Spectrum Tough PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Spectrum Tough PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Sunlu PETG": {
+    "0.25": {
+      "base": "Sunlu PETG",
+      "source_flow": 8.0,
+      "flow": 4,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Sunlu PETG",
+      "source_flow": 8.0,
+      "flow": 8,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Sunlu PETG",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Sunlu PETG",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    }
+  },
+  "Sunlu PLA": {
+    "0.25": {
+      "base": "Sunlu PLA",
+      "source_flow": 14.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Sunlu PLA",
+      "source_flow": 14.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Sunlu PLA",
+      "source_flow": 14.0,
+      "flow": 14.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Sunlu PLA",
+      "source_flow": 14.0,
+      "flow": 14.0,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Sunlu PLA+ 2.0": {
+    "0.25": {
+      "base": "Sunlu PLA+ 2.0",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Sunlu PLA+ 2.0",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Sunlu PLA+ 2.0",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Sunlu PLA+ 2.0",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Taulman Bridge": {
+    "0.25": {
+      "base": "Taulman Bridge",
+      "source_flow": 7.0,
+      "flow": 2,
+      "type": "PA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Taulman Bridge",
+      "source_flow": 7.0,
+      "flow": 5,
+      "type": "PA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Taulman Bridge",
+      "source_flow": 7.0,
+      "flow": 6,
+      "type": "PA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Taulman Bridge",
+      "source_flow": 7.0,
+      "flow": 7,
+      "type": "PA",
+      "abrasive": false
+    }
+  },
+  "Taulman T-Glase": {
+    "0.25": {
+      "base": "Taulman T-Glase",
+      "source_flow": 8.0,
+      "flow": 4,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Taulman T-Glase",
+      "source_flow": 8.0,
+      "flow": 8,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Taulman T-Glase",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Taulman T-Glase",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    }
+  },
+  "Tectonic-3D AURA ASA+": {
+    "0.25": {
+      "base": "Tectonic-3D AURA ASA+",
+      "source_flow": 11.0,
+      "flow": 4,
+      "type": "ASA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Tectonic-3D AURA ASA+",
+      "source_flow": 11.0,
+      "flow": 9,
+      "type": "ASA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Tectonic-3D AURA ASA+",
+      "source_flow": 11.0,
+      "flow": 10,
+      "type": "ASA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Tectonic-3D AURA ASA+",
+      "source_flow": 11.0,
+      "flow": 11,
+      "type": "ASA",
+      "abrasive": false
+    }
+  },
+  "Tectonic-3D AURA PETG": {
+    "0.25": {
+      "base": "Tectonic-3D AURA PETG",
+      "source_flow": 8.0,
+      "flow": 4,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Tectonic-3D AURA PETG",
+      "source_flow": 8.0,
+      "flow": 8,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Tectonic-3D AURA PETG",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Tectonic-3D AURA PETG",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    }
+  },
+  "Tectonic-3D AURA PLA": {
+    "0.25": {
+      "base": "Tectonic-3D AURA PLA",
+      "source_flow": 14.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Tectonic-3D AURA PLA",
+      "source_flow": 14.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Tectonic-3D AURA PLA",
+      "source_flow": 14.0,
+      "flow": 14.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Tectonic-3D AURA PLA",
+      "source_flow": 14.0,
+      "flow": 14.0,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Tectonic-3D KRATIR PA11 CF": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "Tectonic-3D KRATIR PA11 CF",
+      "source_flow": 8.0,
+      "flow": 5,
+      "type": "PA",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "Tectonic-3D KRATIR PA11 CF",
+      "source_flow": 8.0,
+      "flow": 6,
+      "type": "PA",
+      "abrasive": true
+    }
+  },
+  "Tectonic-3D KRATIR PA6.66 CF": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "Tectonic-3D KRATIR PA6.66 CF",
+      "source_flow": 10.0,
+      "flow": 5,
+      "type": "PA",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "Tectonic-3D KRATIR PA6.66 CF",
+      "source_flow": 10.0,
+      "flow": 6,
+      "type": "PA",
+      "abrasive": true
+    }
+  },
+  "Tectonic-3D KRATIR PP CF": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "Tectonic-3D KRATIR PP CF",
+      "source_flow": 4.0,
+      "flow": 4.0,
+      "type": "PP",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "Tectonic-3D KRATIR PP CF",
+      "source_flow": 4.0,
+      "flow": 4.0,
+      "type": "PP",
+      "abrasive": true
+    }
+  },
+  "Ultrafuse ABS": {
+    "0.25": {
+      "base": "Ultrafuse ABS",
+      "source_flow": 11.0,
+      "flow": 4,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Ultrafuse ABS",
+      "source_flow": 11.0,
+      "flow": 9,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Ultrafuse ABS",
+      "source_flow": 11.0,
+      "flow": 10,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Ultrafuse ABS",
+      "source_flow": 11.0,
+      "flow": 11,
+      "type": "ABS",
+      "abrasive": false
+    }
+  },
+  "Ultrafuse ABS Fusion+": {
+    "0.25": {
+      "base": "Ultrafuse ABS Fusion+",
+      "source_flow": 11.0,
+      "flow": 4,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Ultrafuse ABS Fusion+",
+      "source_flow": 11.0,
+      "flow": 9,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Ultrafuse ABS Fusion+",
+      "source_flow": 11.0,
+      "flow": 10,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Ultrafuse ABS Fusion+",
+      "source_flow": 11.0,
+      "flow": 11,
+      "type": "ABS",
+      "abrasive": false
+    }
+  },
+  "Ultrafuse ASA": {
+    "0.25": {
+      "base": "Ultrafuse ASA",
+      "source_flow": 5.0,
+      "flow": 4,
+      "type": "ASA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Ultrafuse ASA",
+      "source_flow": 5.0,
+      "flow": 5.0,
+      "type": "ASA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Ultrafuse ASA",
+      "source_flow": 5.0,
+      "flow": 5.0,
+      "type": "ASA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Ultrafuse ASA",
+      "source_flow": 5.0,
+      "flow": 5.0,
+      "type": "ASA",
+      "abrasive": false
+    }
+  },
+  "Ultrafuse HIPS": {
+    "0.25": {
+      "base": "Ultrafuse HIPS",
+      "source_flow": 11.0,
+      "flow": 4,
+      "type": "HIPS",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Ultrafuse HIPS",
+      "source_flow": 11.0,
+      "flow": 9,
+      "type": "HIPS",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Ultrafuse HIPS",
+      "source_flow": 11.0,
+      "flow": 10,
+      "type": "HIPS",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Ultrafuse HIPS",
+      "source_flow": 11.0,
+      "flow": 11,
+      "type": "HIPS",
+      "abrasive": false
+    }
+  },
+  "Ultrafuse Metal": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "Ultrafuse Metal",
+      "source_flow": 4.0,
+      "flow": 3,
+      "type": "METAL",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "Ultrafuse Metal",
+      "source_flow": 4.0,
+      "flow": 3.5,
+      "type": "METAL",
+      "abrasive": true
+    }
+  },
+  "Ultrafuse PA": {
+    "0.25": {
+      "base": "Ultrafuse PA",
+      "source_flow": 11.0,
+      "flow": 2,
+      "type": "PA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Ultrafuse PA",
+      "source_flow": 11.0,
+      "flow": 5,
+      "type": "PA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Ultrafuse PA",
+      "source_flow": 11.0,
+      "flow": 6,
+      "type": "PA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Ultrafuse PA",
+      "source_flow": 11.0,
+      "flow": 7,
+      "type": "PA",
+      "abrasive": false
+    }
+  },
+  "Ultrafuse PA6 GF30": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "Ultrafuse PA6 GF30",
+      "source_flow": 10.0,
+      "flow": 5,
+      "type": "PA",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "Ultrafuse PA6 GF30",
+      "source_flow": 10.0,
+      "flow": 6,
+      "type": "PA",
+      "abrasive": true
+    }
+  },
+  "Ultrafuse PAHT-CF15": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "Ultrafuse PAHT-CF15",
+      "source_flow": 10.0,
+      "flow": 5,
+      "type": "PA",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "Ultrafuse PAHT-CF15",
+      "source_flow": 10.0,
+      "flow": 6,
+      "type": "PA",
+      "abrasive": true
+    }
+  },
+  "Ultrafuse PC-ABS-FR": {
+    "0.25": {
+      "base": "Ultrafuse PC-ABS-FR",
+      "source_flow": 8.0,
+      "flow": 2,
+      "type": "PC",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Ultrafuse PC-ABS-FR",
+      "source_flow": 8.0,
+      "flow": 5,
+      "type": "PC",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Ultrafuse PC-ABS-FR",
+      "source_flow": 8.0,
+      "flow": 6,
+      "type": "PC",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Ultrafuse PC-ABS-FR",
+      "source_flow": 8.0,
+      "flow": 7,
+      "type": "PC",
+      "abrasive": false
+    }
+  },
+  "Ultrafuse PET": {
+    "0.25": {
+      "base": "Ultrafuse PET",
+      "source_flow": 8.0,
+      "flow": 4,
+      "type": "PET",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Ultrafuse PET",
+      "source_flow": 8.0,
+      "flow": 8,
+      "type": "PET",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Ultrafuse PET",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PET",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Ultrafuse PET",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PET",
+      "abrasive": false
+    }
+  },
+  "Ultrafuse PET-CF15": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "Ultrafuse PET-CF15",
+      "source_flow": 10.0,
+      "flow": 5,
+      "type": "PET",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "Ultrafuse PET-CF15",
+      "source_flow": 10.0,
+      "flow": 6,
+      "type": "PET",
+      "abrasive": true
+    }
+  },
+  "Ultrafuse PLA": {
+    "0.25": {
+      "base": "Ultrafuse PLA",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Ultrafuse PLA",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Ultrafuse PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Ultrafuse PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Ultrafuse PP": {
+    "0.25": {
+      "base": "Ultrafuse PP",
+      "source_flow": 2.5,
+      "flow": 2,
+      "type": "PP",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Ultrafuse PP",
+      "source_flow": 2.5,
+      "flow": 2.5,
+      "type": "PP",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Ultrafuse PP",
+      "source_flow": 2.5,
+      "flow": 2.5,
+      "type": "PP",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Ultrafuse PP",
+      "source_flow": 2.5,
+      "flow": 2.5,
+      "type": "PP",
+      "abrasive": false
+    }
+  },
+  "Ultrafuse PP-GF30": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "Ultrafuse PP-GF30",
+      "source_flow": 2.5,
+      "flow": 2.5,
+      "type": "PP",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "Ultrafuse PP-GF30",
+      "source_flow": 2.5,
+      "flow": 2.5,
+      "type": "PP",
+      "abrasive": true
+    }
+  },
+  "Ultrafuse PRO1": {
+    "0.25": {
+      "base": "Ultrafuse PRO1",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Ultrafuse PRO1",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Ultrafuse PRO1",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Ultrafuse PRO1",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Ultrafuse TPC-45D": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "Ultrafuse TPC-45D",
+      "source_flow": 1.2,
+      "flow": 1.2,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Ultrafuse TPC-45D",
+      "source_flow": 1.2,
+      "flow": 1.2,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Ultrafuse TPC-45D",
+      "source_flow": 1.2,
+      "flow": 1.2,
+      "type": "FLEX",
+      "abrasive": false
+    }
+  },
+  "Ultrafuse TPU-64D": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "Ultrafuse TPU-64D",
+      "source_flow": 1.2,
+      "flow": 1.2,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Ultrafuse TPU-64D",
+      "source_flow": 1.2,
+      "flow": 1.2,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Ultrafuse TPU-64D",
+      "source_flow": 1.2,
+      "flow": 1.2,
+      "type": "FLEX",
+      "abrasive": false
+    }
+  },
+  "Ultrafuse TPU-85A": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "Ultrafuse TPU-85A",
+      "source_flow": 1.2,
+      "flow": 1.2,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Ultrafuse TPU-85A",
+      "source_flow": 1.2,
+      "flow": 1.2,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Ultrafuse TPU-85A",
+      "source_flow": 1.2,
+      "flow": 1.2,
+      "type": "FLEX",
+      "abrasive": false
+    }
+  },
+  "Ultrafuse TPU-95A": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "Ultrafuse TPU-95A",
+      "source_flow": 1.2,
+      "flow": 1.2,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Ultrafuse TPU-95A",
+      "source_flow": 1.2,
+      "flow": 1.2,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Ultrafuse TPU-95A",
+      "source_flow": 1.2,
+      "flow": 1.2,
+      "type": "FLEX",
+      "abrasive": false
+    }
+  },
+  "Ultrafuse rPET": {
+    "0.25": {
+      "base": "Ultrafuse rPET",
+      "source_flow": 8.0,
+      "flow": 4,
+      "type": "PET",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Ultrafuse rPET",
+      "source_flow": 8.0,
+      "flow": 8,
+      "type": "PET",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Ultrafuse rPET",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PET",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Ultrafuse rPET",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PET",
+      "abrasive": false
+    }
+  },
+  "VOXELPETG+": {
+    "0.25": {
+      "base": "VOXELPETG+",
+      "source_flow": 8.0,
+      "flow": 4,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "VOXELPETG+",
+      "source_flow": 8.0,
+      "flow": 8,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "VOXELPETG+",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "VOXELPETG+",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    }
+  },
+  "VOXELPLA+": {
+    "0.25": {
+      "base": "VOXELPLA+",
+      "source_flow": 13.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "VOXELPLA+",
+      "source_flow": 13.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "VOXELPLA+",
+      "source_flow": 13.0,
+      "flow": 13.0,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "VOXELPLA+",
+      "source_flow": 13.0,
+      "flow": 13.0,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Verbatim ABS": {
+    "0.25": {
+      "base": "Verbatim ABS",
+      "source_flow": 11.0,
+      "flow": 4,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Verbatim ABS",
+      "source_flow": 11.0,
+      "flow": 9,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Verbatim ABS",
+      "source_flow": 11.0,
+      "flow": 10,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Verbatim ABS",
+      "source_flow": 11.0,
+      "flow": 11,
+      "type": "ABS",
+      "abrasive": false
+    }
+  },
+  "Verbatim BVOH": {
+    "0.25": {
+      "base": "Verbatim BVOH",
+      "source_flow": 4.0,
+      "flow": 1.5,
+      "type": "BVOH",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Verbatim BVOH",
+      "source_flow": 4.0,
+      "flow": 3,
+      "type": "BVOH",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Verbatim BVOH",
+      "source_flow": 4.0,
+      "flow": 4,
+      "type": "BVOH",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Verbatim BVOH",
+      "source_flow": 4.0,
+      "flow": 4.0,
+      "type": "BVOH",
+      "abrasive": false
+    }
+  },
+  "Verbatim PETG": {
+    "0.25": {
+      "base": "Verbatim PETG",
+      "source_flow": 8.0,
+      "flow": 4,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Verbatim PETG",
+      "source_flow": 8.0,
+      "flow": 8,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Verbatim PETG @0.6 nozzle",
+      "source_flow": 15.0,
+      "flow": 11,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Verbatim PETG",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    }
+  },
+  "Verbatim PLA": {
+    "0.25": {
+      "base": "Verbatim PLA",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Verbatim PLA",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Verbatim PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Verbatim PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "Verbatim PP": {
+    "0.25": {
+      "base": "Verbatim PP",
+      "source_flow": 5.0,
+      "flow": 2,
+      "type": "PP",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Verbatim PP",
+      "source_flow": 5.0,
+      "flow": 5,
+      "type": "PP",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "Verbatim PP",
+      "source_flow": 5.0,
+      "flow": 5.0,
+      "type": "PP",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "Verbatim PP",
+      "source_flow": 5.0,
+      "flow": 5.0,
+      "type": "PP",
+      "abrasive": false
+    }
+  },
+  "Würth ABS": {
+    "0.25": {
+      "base": "Würth ABS @XL",
+      "source_flow": 15.0,
+      "flow": 4,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Würth ABS @XL",
+      "source_flow": 15.0,
+      "flow": 9,
+      "type": "ABS",
+      "abrasive": false
+    },
+    "0.6": "nozzle restriction",
+    "0.8": "nozzle restriction"
+  },
+  "Würth ASA": {
+    "0.25": {
+      "base": "Würth ASA @XL",
+      "source_flow": 15.0,
+      "flow": 4,
+      "type": "ASA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Würth ASA @XL",
+      "source_flow": 15.0,
+      "flow": 9,
+      "type": "ASA",
+      "abrasive": false
+    },
+    "0.6": "nozzle restriction",
+    "0.8": "nozzle restriction"
+  },
+  "Würth ASA GF15": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "Würth ASA GF15 @XL",
+      "source_flow": 15.0,
+      "flow": 6,
+      "type": "ASA",
+      "abrasive": true
+    },
+    "0.6": "nozzle restriction",
+    "0.8": "nozzle restriction"
+  },
+  "Würth PETG": {
+    "0.25": {
+      "base": "Würth PETG @XL",
+      "source_flow": 10.0,
+      "flow": 4,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Würth PETG @XL",
+      "source_flow": 10.0,
+      "flow": 8,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.6": "nozzle restriction",
+    "0.8": "nozzle restriction"
+  },
+  "Würth PETG Matt": {
+    "0.25": {
+      "base": "Würth PETG Matt @XL",
+      "source_flow": 10.0,
+      "flow": 4,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Würth PETG Matt @XL",
+      "source_flow": 10.0,
+      "flow": 8,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.6": "nozzle restriction",
+    "0.8": "nozzle restriction"
+  },
+  "Würth PLA": {
+    "0.25": {
+      "base": "Würth PLA @XL",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Würth PLA @XL",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": "nozzle restriction",
+    "0.8": "nozzle restriction"
+  },
+  "Würth PLA Matt": {
+    "0.25": {
+      "base": "Würth PLA Matt @XL",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "Würth PLA Matt @XL",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": "nozzle restriction",
+    "0.8": "nozzle restriction"
+  },
+  "Würth TPU 95A": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "Würth TPU 95A @XL",
+      "source_flow": 2.5,
+      "flow": 2.4,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.6": "nozzle restriction",
+    "0.8": "nozzle restriction"
+  },
+  "addnorth Adamant S1": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "addnorth Adamant S1",
+      "source_flow": 1.7,
+      "flow": 1.7,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "addnorth Adamant S1",
+      "source_flow": 1.7,
+      "flow": 1.7,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "addnorth Adamant S1",
+      "source_flow": 1.7,
+      "flow": 1.7,
+      "type": "FLEX",
+      "abrasive": false
+    }
+  },
+  "addnorth Adura X": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "addnorth Adura X",
+      "source_flow": 4.0,
+      "flow": 4.0,
+      "type": "PA",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "addnorth Adura X",
+      "source_flow": 4.0,
+      "flow": 4.0,
+      "type": "PA",
+      "abrasive": true
+    }
+  },
+  "addnorth E-PLA": {
+    "0.25": {
+      "base": "addnorth E-PLA",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "addnorth E-PLA",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "addnorth E-PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "addnorth E-PLA",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "addnorth ESD-PETG": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "addnorth ESD-PETG",
+      "source_flow": 2.0,
+      "flow": 2.0,
+      "type": "PETG",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "addnorth ESD-PETG",
+      "source_flow": 2.0,
+      "flow": 2.0,
+      "type": "PETG",
+      "abrasive": true
+    }
+  },
+  "addnorth OBC Polyethylene": {
+    "0.25": "nozzle restriction",
+    "0.4": {
+      "base": "addnorth OBC Polyethylene",
+      "source_flow": 4.0,
+      "flow": 2.4,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "addnorth OBC Polyethylene",
+      "source_flow": 4.0,
+      "flow": 3.2,
+      "type": "FLEX",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "addnorth OBC Polyethylene",
+      "source_flow": 4.0,
+      "flow": 3.6,
+      "type": "FLEX",
+      "abrasive": false
+    }
+  },
+  "addnorth PETG": {
+    "0.25": {
+      "base": "addnorth PETG",
+      "source_flow": 8.0,
+      "flow": 4,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "addnorth PETG",
+      "source_flow": 8.0,
+      "flow": 8,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "addnorth PETG",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "addnorth PETG",
+      "source_flow": 8.0,
+      "flow": 8.0,
+      "type": "PETG",
+      "abrasive": false
+    }
+  },
+  "addnorth Rigid X": {
+    "0.25": "nozzle restriction",
+    "0.4": "nozzle restriction",
+    "0.6": {
+      "base": "addnorth Rigid X",
+      "source_flow": 5.0,
+      "flow": 5,
+      "type": "PETG",
+      "abrasive": true
+    },
+    "0.8": {
+      "base": "addnorth Rigid X",
+      "source_flow": 5.0,
+      "flow": 5.0,
+      "type": "PETG",
+      "abrasive": true
+    }
+  },
+  "addnorth Textura": {
+    "0.25": {
+      "base": "addnorth Textura",
+      "source_flow": 15.0,
+      "flow": 5,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "addnorth Textura",
+      "source_flow": 15.0,
+      "flow": 12,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "addnorth Textura",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "addnorth Textura",
+      "source_flow": 15.0,
+      "flow": 15,
+      "type": "PLA",
+      "abrasive": false
+    }
+  },
+  "igus® iglidur® i150": {
+    "0.25": {
+      "base": "igus® iglidur® i150",
+      "source_flow": 8.0,
+      "flow": 2,
+      "type": "IGLIDUR",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "igus® iglidur® i150",
+      "source_flow": 8.0,
+      "flow": 5,
+      "type": "IGLIDUR",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "igus® iglidur® i150",
+      "source_flow": 8.0,
+      "flow": 6,
+      "type": "IGLIDUR",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "igus® iglidur® i150",
+      "source_flow": 8.0,
+      "flow": 7,
+      "type": "IGLIDUR",
+      "abrasive": false
+    }
+  },
+  "igus® iglidur® i190": {
+    "0.25": {
+      "base": "igus® iglidur® i190",
+      "source_flow": 10.0,
+      "flow": 2,
+      "type": "IGLIDUR",
+      "abrasive": false
+    },
+    "0.4": {
+      "base": "igus® iglidur® i190",
+      "source_flow": 10.0,
+      "flow": 5,
+      "type": "IGLIDUR",
+      "abrasive": false
+    },
+    "0.6": {
+      "base": "igus® iglidur® i190",
+      "source_flow": 10.0,
+      "flow": 6,
+      "type": "IGLIDUR",
+      "abrasive": false
+    },
+    "0.8": {
+      "base": "igus® iglidur® i190",
+      "source_flow": 10.0,
+      "flow": 7,
+      "type": "IGLIDUR",
+      "abrasive": false
+    }
+  }
+}

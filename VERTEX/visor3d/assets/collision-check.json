@@ -1,0 +1,1062 @@
+{
+  "source_sha256": "6634f4a7a9c1014429c5d212528d3fabb43f533ad79570fb93ead58270e09f3f",
+  "method": "Triangle surface intersections on simplified viewer meshes; not swept or solid-volume collision detection; positive candidates verified on unsimplified source triangles",
+  "physical_registration_verified": false,
+  "baseline_pose": {
+    "x": 150,
+    "y": 150,
+    "z": 30
+  },
+  "baseline_contacts": [
+    {
+      "pair": [
+        26,
+        62
+      ],
+      "point": [
+        0.3877357542514801,
+        -153.13124084472656,
+        -302.2300720214844
+      ],
+      "parts": [
+        "FIXED PARTS / GT3 BELT",
+        "PLASTIC PARTS (1) / Y BELT HOLDER"
+      ]
+    },
+    {
+      "pair": [
+        27,
+        49
+      ],
+      "point": [
+        -73.55113983154297,
+        -201.02374267578125,
+        -292.0259094238281
+      ],
+      "parts": [
+        "BLOCK / PRODUCT_NAME_1 (1)",
+        "MGN12C1R300ZFC-HiwinCorporation-3D-02-04-2021 / MGN12HZFC-HiwinCorporation-3D-02-04-2021"
+      ]
+    },
+    {
+      "pair": [
+        28,
+        49
+      ],
+      "point": [
+        -73.55113983154297,
+        -100.40974426269531,
+        -292.0259094238281
+      ],
+      "parts": [
+        "MGN12HZFC-HiwinCorporation-3D-02-04-2021 (2) / PRODUCT_NAME_1 (2)",
+        "MGN12C1R300ZFC-HiwinCorporation-3D-02-04-2021 / MGN12HZFC-HiwinCorporation-3D-02-04-2021"
+      ]
+    },
+    {
+      "pair": [
+        29,
+        49
+      ],
+      "point": [
+        -73.55113983154297,
+        -100.40974426269531,
+        -292.0259094238281
+      ],
+      "parts": [
+        "MGN12HZFC-HiwinCorporation-3D-02-04-2021 (2) / PRODUCT_NAME_2 (2)",
+        "MGN12C1R300ZFC-HiwinCorporation-3D-02-04-2021 / MGN12HZFC-HiwinCorporation-3D-02-04-2021"
+      ]
+    },
+    {
+      "pair": [
+        31,
+        49
+      ],
+      "point": [
+        -75.9325942993164,
+        -137.8097381591797,
+        -292.0259094238281
+      ],
+      "parts": [
+        "MGN12HZFC-HiwinCorporation-3D-02-04-2021 (2) / PRODUCT_NAME_3 (2)",
+        "MGN12C1R300ZFC-HiwinCorporation-3D-02-04-2021 / MGN12HZFC-HiwinCorporation-3D-02-04-2021"
+      ]
+    },
+    {
+      "pair": [
+        33,
+        49
+      ],
+      "point": [
+        -73.5528793334961,
+        -95.40974426269531,
+        -292.0259094238281
+      ],
+      "parts": [
+        "MGN12HZFC-HiwinCorporation-3D-02-04-2021 (2) / PRODUCT_NAME_4 (2)",
+        "MGN12C1R300ZFC-HiwinCorporation-3D-02-04-2021 / MGN12HZFC-HiwinCorporation-3D-02-04-2021"
+      ]
+    },
+    {
+      "pair": [
+        34,
+        49
+      ],
+      "point": [
+        -73.5992202758789,
+        -137.8097381591797,
+        -292.0259094238281
+      ],
+      "parts": [
+        "MGN12HZFC-HiwinCorporation-3D-02-04-2021 (2) / PRODUCT_NAME_5 (2)",
+        "MGN12C1R300ZFC-HiwinCorporation-3D-02-04-2021 / MGN12HZFC-HiwinCorporation-3D-02-04-2021"
+      ]
+    },
+    {
+      "pair": [
+        43,
+        49
+      ],
+      "point": [
+        -73.55113983154297,
+        -201.02374267578125,
+        -292.0259094238281
+      ],
+      "parts": [
+        "BLOCK / PRODUCT_NAME_2 (1)",
+        "MGN12C1R300ZFC-HiwinCorporation-3D-02-04-2021 / MGN12HZFC-HiwinCorporation-3D-02-04-2021"
+      ]
+    },
+    {
+      "pair": [
+        45,
+        49
+      ],
+      "point": [
+        -75.19751739501953,
+        -238.42373657226562,
+        -292.0259094238281
+      ],
+      "parts": [
+        "BLOCK / PRODUCT_NAME_3 (1)",
+        "MGN12C1R300ZFC-HiwinCorporation-3D-02-04-2021 / MGN12HZFC-HiwinCorporation-3D-02-04-2021"
+      ]
+    },
+    {
+      "pair": [
+        47,
+        49
+      ],
+      "point": [
+        -73.5992202758789,
+        -194.52374267578125,
+        -292.0259094238281
+      ],
+      "parts": [
+        "BLOCK / PRODUCT_NAME_4 (1)",
+        "MGN12C1R300ZFC-HiwinCorporation-3D-02-04-2021 / MGN12HZFC-HiwinCorporation-3D-02-04-2021"
+      ]
+    },
+    {
+      "pair": [
+        48,
+        49
+      ],
+      "point": [
+        -73.5528793334961,
+        -239.92373657226562,
+        -292.0259094238281
+      ],
+      "parts": [
+        "BLOCK / PRODUCT_NAME_5 (1)",
+        "MGN12C1R300ZFC-HiwinCorporation-3D-02-04-2021 / MGN12HZFC-HiwinCorporation-3D-02-04-2021"
+      ]
+    },
+    {
+      "pair": [
+        50,
+        61
+      ],
+      "point": [
+        85.05036163330078,
+        -189.65673828125,
+        -292.5259094238281
+      ],
+      "parts": [
+        "BLOCK (1) / PRODUCT_NAME_1",
+        "MGN12C1R300ZFC-HiwinCorporation-3D-02-04-2021 / MGN12HZFC-HiwinCorporation-3D-02-04-2021 (1)"
+      ]
+    },
+    {
+      "pair": [
+        54,
+        61
+      ],
+      "point": [
+        84.50228118896484,
+        -150.75674438476562,
+        -292.0259094238281
+      ],
+      "parts": [
+        "BLOCK (1) / PRODUCT_NAME_5",
+        "MGN12C1R300ZFC-HiwinCorporation-3D-02-04-2021 / MGN12HZFC-HiwinCorporation-3D-02-04-2021 (1)"
+      ]
+    },
+    {
+      "pair": [
+        56,
+        61
+      ],
+      "point": [
+        84.51666259765625,
+        -194.65673828125,
+        -292.0259094238281
+      ],
+      "parts": [
+        "BLOCK (1) / PRODUCT_NAME_4",
+        "MGN12C1R300ZFC-HiwinCorporation-3D-02-04-2021 / MGN12HZFC-HiwinCorporation-3D-02-04-2021 (1)"
+      ]
+    },
+    {
+      "pair": [
+        57,
+        61
+      ],
+      "point": [
+        82.42532348632812,
+        -189.65673828125,
+        -292.0259094238281
+      ],
+      "parts": [
+        "BLOCK (1) / PRODUCT_NAME_2",
+        "MGN12C1R300ZFC-HiwinCorporation-3D-02-04-2021 / MGN12HZFC-HiwinCorporation-3D-02-04-2021 (1)"
+      ]
+    },
+    {
+      "pair": [
+        59,
+        61
+      ],
+      "point": [
+        84.55036163330078,
+        -152.25674438476562,
+        -292.0259094238281
+      ],
+      "parts": [
+        "BLOCK (1) / PRODUCT_NAME_3",
+        "MGN12C1R300ZFC-HiwinCorporation-3D-02-04-2021 / MGN12HZFC-HiwinCorporation-3D-02-04-2021 (1)"
+      ]
+    },
+    {
+      "pair": [
+        78,
+        191
+      ],
+      "point": [
+        188.98199462890625,
+        -154.77828979492188,
+        -162.07183837890625
+      ],
+      "parts": [
+        "Z MOTORS / Z MOROT RIGHT",
+        "RAIL PRUSA/ZARIBO VERSION (1) / TRAPEZOID NUTS (1)"
+      ]
+    },
+    {
+      "pair": [
+        84,
+        191
+      ],
+      "point": [
+        -189.13690185546875,
+        -154.80224609375,
+        -163.47305297851562
+      ],
+      "parts": [
+        "Z MOTORS / Z MOTOR LEFT",
+        "RAIL PRUSA/ZARIBO VERSION (1) / TRAPEZOID NUTS (1)"
+      ]
+    },
+    {
+      "pair": [
+        91,
+        141
+      ],
+      "point": [
+        -206.28482055664062,
+        -155.8488006591797,
+        -164.65682983398438
+      ],
+      "parts": [
+        "Z AXIS / Z SMOOTH RODS 10mm",
+        "BEARINGS / LEFT"
+      ]
+    },
+    {
+      "pair": [
+        91,
+        142
+      ],
+      "point": [
+        207.40061950683594,
+        -165.71841430664062,
+        -193.98275756835938
+      ],
+      "parts": [
+        "Z AXIS / Z SMOOTH RODS 10mm",
+        "BEARINGS / RIGHT"
+      ]
+    },
+    {
+      "pair": [
+        150,
+        188
+      ],
+      "point": [
+        25.707096099853516,
+        -143.451416015625,
+        -189.2518310546875
+      ],
+      "parts": [
+        "PRUSA PULLEY (1) (1) / GT3 BELT (1)",
+        "EXTRUSOR MMU2S+ (1) / MOD x-carriage 1.0 v2 (1)"
+      ]
+    },
+    {
+      "pair": [
+        151,
+        179
+      ],
+      "point": [
+        14.917102813720703,
+        -144.24237060546875,
+        -178.19537353515625
+      ],
+      "parts": [
+        "MGN12 x400mm RAIL (1) / Rail 400mm (1)",
+        "MOD x-carriage 1.0 v2 (1) / Main Block (1) (1)"
+      ]
+    },
+    {
+      "pair": [
+        151,
+        181
+      ],
+      "point": [
+        19.917102813720703,
+        -143.29043579101562,
+        -178.19537353515625
+      ],
+      "parts": [
+        "MGN12 x400mm RAIL (1) / Rail 400mm (1)",
+        "MOD x-carriage 1.0 v2 (1) / Red End Cap (1) (1)"
+      ]
+    },
+    {
+      "pair": [
+        151,
+        182
+      ],
+      "point": [
+        19.917102813720703,
+        -143.202392578125,
+        -178.19537353515625
+      ],
+      "parts": [
+        "MGN12 x400mm RAIL (1) / Rail 400mm (1)",
+        "MOD x-carriage 1.0 v2 (1) / Green End Cap (1) (1)"
+      ]
+    },
+    {
+      "pair": [
+        151,
+        186
+      ],
+      "point": [
+        -19.582897186279297,
+        -146.57850646972656,
+        -166.19537353515625
+      ],
+      "parts": [
+        "MGN12 x400mm RAIL (1) / Rail 400mm (1)",
+        "MOD x-carriage 1.0 v2 (1) / Green End Cap (1) (1)"
+      ]
+    },
+    {
+      "pair": [
+        151,
+        187
+      ],
+      "point": [
+        -22.082897186279297,
+        -145.84945678710938,
+        -167.57821655273438
+      ],
+      "parts": [
+        "MGN12 x400mm RAIL (1) / Rail 400mm (1)",
+        "MOD x-carriage 1.0 v2 (1) / Red End Cap (1) (1)"
+      ]
+    },
+    {
+      "pair": [
+        151,
+        188
+      ],
+      "point": [
+        -24.445720672607422,
+        -142.8897705078125,
+        -178.19537353515625
+      ],
+      "parts": [
+        "MGN12 x400mm RAIL (1) / Rail 400mm (1)",
+        "EXTRUSOR MMU2S+ (1) / MOD x-carriage 1.0 v2 (1)"
+      ]
+    }
+  ],
+  "limitations": [
+    "CAD-to-machine registration is provisional",
+    "Pairs intersecting at centre are excluded as possible assembly interfaces; their endpoint collisions can be missed",
+    "Only sampled endpoint poses; intermediate collisions and contained solids can be missed",
+    "Simplification can move surfaces and cause false positives or missed contacts",
+    "Cables, tolerances, deformation and missing STEP geometry are not modelled",
+    "Results never authorize physical travel"
+  ],
+  "cases": [
+    {
+      "id": "centre",
+      "label": "Centro",
+      "pose": {
+        "x": 150,
+        "y": 150,
+        "z": 30
+      },
+      "contacts": [],
+      "visual_contacts_rejected": 0
+    },
+    {
+      "id": "x_left",
+      "label": "X izquierda",
+      "pose": {
+        "x": 0,
+        "y": 150,
+        "z": 30
+      },
+      "contacts": [],
+      "visual_contacts_rejected": 0
+    },
+    {
+      "id": "x_right",
+      "label": "X derecha",
+      "pose": {
+        "x": 302,
+        "y": 150,
+        "z": 30
+      },
+      "contacts": [
+        {
+          "pair": [
+            146,
+            188
+          ],
+          "point": [
+            176.71365356445312,
+            -148.64813232421875,
+            -187.60089111328125
+          ],
+          "parts": [
+            "PRUSA PULLEY (1) (1) / PLASTIC PARTS (4) (1)",
+            "EXTRUSOR MMU2S+ (1) / MOD x-carriage 1.0 v2 (1)"
+          ],
+          "confirmed_on_source_triangles": true
+        },
+        {
+          "pair": [
+            147,
+            188
+          ],
+          "point": [
+            176.71340942382812,
+            -140.86981201171875,
+            -181.15684509277344
+          ],
+          "parts": [
+            "PRUSA PULLEY (1) (1) / PLASTIC PARTS (4) (1)",
+            "EXTRUSOR MMU2S+ (1) / MOD x-carriage 1.0 v2 (1)"
+          ],
+          "confirmed_on_source_triangles": true
+        },
+        {
+          "pair": [
+            148,
+            188
+          ],
+          "point": [
+            177.70709228515625,
+            -146.7856903076172,
+            -192.75326538085938
+          ],
+          "parts": [
+            "SMOOTH PULLEY (1) / Idler Roller, flat (1)",
+            "EXTRUSOR MMU2S+ (1) / MOD x-carriage 1.0 v2 (1)"
+          ],
+          "confirmed_on_source_triangles": true
+        }
+      ],
+      "visual_contacts_rejected": 0
+    },
+    {
+      "id": "y_min",
+      "label": "Y m\u00ednimo \u00b7 cama atr\u00e1s",
+      "pose": {
+        "x": 150,
+        "y": -8,
+        "z": 30
+      },
+      "contacts": [],
+      "visual_contacts_rejected": 0
+    },
+    {
+      "id": "y_max",
+      "label": "Y m\u00e1ximo \u00b7 cama delante",
+      "pose": {
+        "x": 150,
+        "y": 307.22,
+        "z": 30
+      },
+      "contacts": [
+        {
+          "pair": [
+            22,
+            45
+          ],
+          "point": [
+            -92.25113677978516,
+            -391.87530517578125,
+            -293.02630615234375
+          ],
+          "parts": [
+            "PLASTIC PARTS / Y LINEAR RODS HOLDERS",
+            "BLOCK / PRODUCT_NAME_3 (1)"
+          ],
+          "confirmed_on_source_triangles": true
+        },
+        {
+          "pair": [
+            22,
+            46
+          ],
+          "point": [
+            -71.7133560180664,
+            -395.5437316894531,
+            -292.02630615234375
+          ],
+          "parts": [
+            "PLASTIC PARTS / Y LINEAR RODS HOLDERS",
+            "BLOCK / PRODUCT_NAME_3 (1)"
+          ],
+          "confirmed_on_source_triangles": true
+        },
+        {
+          "pair": [
+            22,
+            48
+          ],
+          "point": [
+            -66.05547332763672,
+            -395.64373779296875,
+            -292.02630615234375
+          ],
+          "parts": [
+            "PLASTIC PARTS / Y LINEAR RODS HOLDERS",
+            "BLOCK / PRODUCT_NAME_5 (1)"
+          ],
+          "confirmed_on_source_triangles": true
+        }
+      ],
+      "visual_contacts_rejected": 0
+    },
+    {
+      "id": "z_top",
+      "label": "Z arriba",
+      "pose": {
+        "x": 150,
+        "y": 150,
+        "z": 425
+      },
+      "contacts": [],
+      "visual_contacts_rejected": 0
+    },
+    {
+      "id": "z_bottom",
+      "label": "Z hacia cama",
+      "pose": {
+        "x": 150,
+        "y": 150,
+        "z": 0.15
+      },
+      "contacts": [],
+      "visual_contacts_rejected": 0
+    },
+    {
+      "id": "candidate_corner",
+      "label": "Estudio CAD anterior X298 / Y300",
+      "pose": {
+        "x": 298,
+        "y": 300,
+        "z": 30
+      },
+      "contacts": [],
+      "visual_contacts_rejected": 0
+    },
+    {
+      "label": "CONTACTO OBSERVADO \u00b7 X derecha",
+      "pose": {
+        "x": 301.0078125,
+        "y": 150,
+        "z": 30
+      },
+      "contacts": [
+        {
+          "pair": [
+            146,
+            188
+          ],
+          "point": [
+            176.71365356445312,
+            -148.86981201171875,
+            -185.66339111328125
+          ],
+          "parts": [
+            "PRUSA PULLEY (1) (1) / PLASTIC PARTS (4) (1)",
+            "EXTRUSOR MMU2S+ (1) / MOD x-carriage 1.0 v2 (1)"
+          ],
+          "confirmed_on_source_triangles": true
+        }
+      ],
+      "source": "operator confirmed contact; CAD supplies approximate contact pose, not a measured physical coordinate",
+      "operator_contact": true,
+      "requested_pose": {
+        "x": 302.0,
+        "y": 150.0,
+        "z": 30.0
+      },
+      "id": "observed_x_right",
+      "registered_contact": true
+    },
+    {
+      "label": "CONTACTO OBSERVADO \u00b7 cama delante",
+      "pose": {
+        "x": 150,
+        "y": 300.7590625,
+        "z": 30
+      },
+      "contacts": [
+        {
+          "pair": [
+            22,
+            48
+          ],
+          "point": [
+            -67.05230712890625,
+            -390.68280029296875,
+            -293.0376892089844
+          ],
+          "parts": [
+            "PLASTIC PARTS / Y LINEAR RODS HOLDERS",
+            "BLOCK / PRODUCT_NAME_5 (1)"
+          ],
+          "confirmed_on_source_triangles": true
+        }
+      ],
+      "source": "operator confirmed contact; CAD supplies approximate contact pose, not a measured physical coordinate",
+      "operator_contact": true,
+      "requested_pose": {
+        "x": 150.02,
+        "y": 307.22,
+        "z": 30.0
+      },
+      "id": "observed_y_max",
+      "registered_contact": true
+    },
+    {
+      "pose": {
+        "x": 150,
+        "y": 150,
+        "z": 437
+      },
+      "contacts": [
+        {
+          "pair": [
+            141,
+            17
+          ],
+          "point": [
+            -213.05410766601562,
+            -153.68792724609375,
+            244.28067016601562
+          ],
+          "parts": [
+            "Puente X \u00b7 rodamiento Z",
+            "Soporte superior Z \u00b7 V2.2"
+          ],
+          "confirmed_on_source_triangles": true
+        }
+      ],
+      "label": "TOPE Z OBSERVADO \u00b7 calibraci\u00f3n Z",
+      "operator_contact": true,
+      "firmware_assigned_z": 437,
+      "source": "operator confirmed upper stop; firmware assigns 437; CAD is translated to match that observed contact, not an independent absolute height measurement",
+      "id": "observed_z_top",
+      "registered_contact": true
+    }
+  ],
+  "physical_strokes": {
+    "firmware": "installed VERTEX 3.11.0",
+    "source": "Built-in LCD Belt test, StallGuard active",
+    "units": "mm of step counts between detected stalls, not encoder metrology",
+    "X": [
+      300.85,
+      300.85
+    ],
+    "Y": [
+      315.41,
+      315.73
+    ],
+    "repeat_delta": {
+      "X": 0,
+      "Y": 0.32
+    },
+    "stallguard_saved": {
+      "X": 233,
+      "Y": 245
+    },
+    "original_stallguard_saved": {
+      "X": 251,
+      "Y": 230
+    },
+    "limitations": [
+      "USB reconnect occurred; full raw SG printout was not captured, saved SG read independently from EEPROM",
+      "Measured strokes are not maximum nozzle coordinates; homing backoff and coordinate transforms must be included"
+    ],
+    "operator_result": "Belt test finished successfully"
+  },
+  "recorded_replay": {
+    "frames": [
+      {
+        "label": "Inicio del recorrido registrado",
+        "pose": {
+          "x": 150,
+          "y": 150,
+          "z": 30
+        },
+        "contacts": [],
+        "source": "recorded command sequence"
+      },
+      {
+        "label": "G1 X0 F900",
+        "pose": {
+          "x": 0.17,
+          "y": 150.0,
+          "z": 30.0
+        },
+        "contacts": [],
+        "source": "recorded firmware destination; actual position after lost steps unknown"
+      },
+      {
+        "label": "CONTACTO OBSERVADO \u00b7 X derecha",
+        "pose": {
+          "x": 301.0078125,
+          "y": 150,
+          "z": 30
+        },
+        "contacts": [
+          {
+            "pair": [
+              146,
+              188
+            ],
+            "point": [
+              176.71365356445312,
+              -148.86981201171875,
+              -185.66339111328125
+            ],
+            "parts": [
+              "PRUSA PULLEY (1) (1) / PLASTIC PARTS (4) (1)",
+              "EXTRUSOR MMU2S+ (1) / MOD x-carriage 1.0 v2 (1)"
+            ],
+            "confirmed_on_source_triangles": true
+          }
+        ],
+        "source": "operator confirmed contact; CAD supplies approximate contact pose, not a measured physical coordinate",
+        "operator_contact": true,
+        "requested_pose": {
+          "x": 302.0,
+          "y": 150.0,
+          "z": 30.0
+        }
+      },
+      {
+        "label": "G1 X150 F900",
+        "pose": {
+          "x": 150.0,
+          "y": 150.0,
+          "z": 30.0
+        },
+        "contacts": [],
+        "source": "recorded firmware destination; actual position after lost steps unknown"
+      },
+      {
+        "label": "G1 Y-8 F900",
+        "pose": {
+          "x": 150.0,
+          "y": -8.0,
+          "z": 30.0
+        },
+        "contacts": [],
+        "source": "recorded firmware destination; actual position after lost steps unknown"
+      },
+      {
+        "label": "CONTACTO OBSERVADO \u00b7 cama delante",
+        "pose": {
+          "x": 150,
+          "y": 300.7590625,
+          "z": 30
+        },
+        "contacts": [
+          {
+            "pair": [
+              22,
+              48
+            ],
+            "point": [
+              -67.05230712890625,
+              -390.68280029296875,
+              -293.0376892089844
+            ],
+            "parts": [
+              "PLASTIC PARTS / Y LINEAR RODS HOLDERS",
+              "BLOCK / PRODUCT_NAME_5 (1)"
+            ],
+            "confirmed_on_source_triangles": true
+          }
+        ],
+        "source": "operator confirmed contact; CAD supplies approximate contact pose, not a measured physical coordinate",
+        "operator_contact": true,
+        "requested_pose": {
+          "x": 150.02,
+          "y": 307.22,
+          "z": 30.0
+        }
+      },
+      {
+        "label": "G1 Y150 F900",
+        "pose": {
+          "x": 150.02,
+          "y": 150.0,
+          "z": 30.0
+        },
+        "contacts": [],
+        "source": "recorded firmware destination; actual position after lost steps unknown"
+      },
+      {
+        "label": "Z80",
+        "pose": {
+          "x": 150.02,
+          "y": 150.0,
+          "z": 80.0
+        },
+        "contacts": [],
+        "source": "recorded firmware destination; actual position after lost steps unknown"
+      },
+      {
+        "label": "Z150",
+        "pose": {
+          "x": 150.02,
+          "y": 150.0,
+          "z": 150.0
+        },
+        "contacts": [],
+        "source": "recorded firmware destination; actual position after lost steps unknown"
+      },
+      {
+        "label": "Z250",
+        "pose": {
+          "x": 150.02,
+          "y": 150.0,
+          "z": 250.0
+        },
+        "contacts": [],
+        "source": "recorded firmware destination; actual position after lost steps unknown"
+      },
+      {
+        "label": "Z350",
+        "pose": {
+          "x": 150.02,
+          "y": 150.0,
+          "z": 350.0
+        },
+        "contacts": [],
+        "source": "recorded firmware destination; actual position after lost steps unknown"
+      },
+      {
+        "label": "Z400",
+        "pose": {
+          "x": 150.02,
+          "y": 150.0,
+          "z": 400.0
+        },
+        "contacts": [],
+        "source": "recorded firmware destination; actual position after lost steps unknown"
+      },
+      {
+        "label": "Z425",
+        "pose": {
+          "x": 150.02,
+          "y": 150.0,
+          "z": 425.0
+        },
+        "contacts": [],
+        "source": "recorded firmware destination; actual position after lost steps unknown"
+      },
+      {
+        "label": "Z300",
+        "pose": {
+          "x": 150.02,
+          "y": 150.0,
+          "z": 300.0
+        },
+        "contacts": [],
+        "source": "recorded firmware destination; actual position after lost steps unknown"
+      },
+      {
+        "label": "Z150",
+        "pose": {
+          "x": 150.02,
+          "y": 150.0,
+          "z": 150.0
+        },
+        "contacts": [],
+        "source": "recorded firmware destination; actual position after lost steps unknown"
+      },
+      {
+        "label": "Z30",
+        "pose": {
+          "x": 150.02,
+          "y": 150.0,
+          "z": 30.0
+        },
+        "contacts": [],
+        "source": "recorded firmware destination; actual position after lost steps unknown"
+      },
+      {
+        "pose": {
+          "x": 150,
+          "y": 150,
+          "z": 437
+        },
+        "contacts": [
+          {
+            "pair": [
+              141,
+              17
+            ],
+            "point": [
+              -213.05410766601562,
+              -153.68792724609375,
+              244.28067016601562
+            ],
+            "parts": [
+              "Puente X \u00b7 rodamiento Z",
+              "Soporte superior Z \u00b7 V2.2"
+            ],
+            "confirmed_on_source_triangles": true
+          }
+        ],
+        "label": "TOPE Z OBSERVADO \u00b7 calibraci\u00f3n Z",
+        "operator_contact": true,
+        "firmware_assigned_z": 437,
+        "source": "operator confirmed upper stop; firmware assigns 437; CAD is translated to match that observed contact, not an independent absolute height measurement"
+      }
+    ],
+    "contact_registration": {
+      "x_right": {
+        "pose": {
+          "x": 301.0078125,
+          "y": 150,
+          "z": 30
+        },
+        "contacts": [
+          {
+            "pair": [
+              146,
+              188
+            ],
+            "point": [
+              176.71365356445312,
+              -148.86981201171875,
+              -185.66339111328125
+            ],
+            "parts": [
+              "PRUSA PULLEY (1) (1) / PLASTIC PARTS (4) (1)",
+              "EXTRUSOR MMU2S+ (1) / MOD x-carriage 1.0 v2 (1)"
+            ],
+            "confirmed_on_source_triangles": true
+          }
+        ]
+      },
+      "y_max": {
+        "pose": {
+          "x": 150,
+          "y": 300.7590625,
+          "z": 30
+        },
+        "contacts": [
+          {
+            "pair": [
+              22,
+              48
+            ],
+            "point": [
+              -67.05230712890625,
+              -390.68280029296875,
+              -293.0376892089844
+            ],
+            "parts": [
+              "PLASTIC PARTS / Y LINEAR RODS HOLDERS",
+              "BLOCK / PRODUCT_NAME_5 (1)"
+            ],
+            "confirmed_on_source_triangles": true
+          }
+        ]
+      },
+      "z_top": {
+        "pose": {
+          "x": 150,
+          "y": 150,
+          "z": 438.9375
+        },
+        "contacts": [
+          {
+            "pair": [
+              141,
+              17
+            ],
+            "point": [
+              -213.05410766601562,
+              -153.68792724609375,
+              244.28067016601562
+            ],
+            "parts": [
+              "Puente X \u00b7 rodamiento Z",
+              "Soporte superior Z \u00b7 V2.2"
+            ],
+            "confirmed_on_source_triangles": true
+          }
+        ]
+      }
+    },
+    "timing": "Illustrative playback speed, not original physical timing",
+    "limitations": "Contact events are observed; exact contact coordinates and dynamics were not recorded. CAD contact positions are approximate and do not calibrate firmware limits."
+  }
+}

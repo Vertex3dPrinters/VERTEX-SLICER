@@ -1,0 +1,20 @@
+VERTEX SLICER - VERTEX 3D PRINTERS
+
+Distribución derivada de PrusaSlicer, desarrollado por Prusa Research y sus
+colaboradores, basado en Slic3r de Alessandro Ranellucci y la comunidad RepRap.
+No es una publicación ni un producto respaldado por Prusa Research.
+
+Los cambios VERTEX incluyen marca, recursos de interfaz, perfiles XL y L, aplicación
+de escritorio, visor e instalador. Se conservan las atribuciones del proyecto
+original y las licencias de sus componentes. PrusaSlicer y sus modificaciones
+se distribuyen bajo GNU AGPLv3 o posterior; véase AGPL-3.0.txt.
+
+Las fuentes correspondientes, las modificaciones y las instrucciones de
+compilación se entregan en VERTEX-SLICER-Source-<versión>.zip junto al instalador.
+distribution.json identifica el commit original y la versión de esta distribución.
+Los recursos WebView2, Python, Three.js y pyserial conservan sus propias licencias.
+
+Perfiles FFF adaptados de Prusa Research 2.5.18 y Templates 2.0.5 y 2.0.1.
+El nombre Vertex 3D Polymers agrupa ajustes adaptados. Los perfiles de otros
+fabricantes conservan su identificación. Los límites de caudal nuevos son
+puntos de partida. Verifica los datos de tu bobina y el tipo de boquilla.

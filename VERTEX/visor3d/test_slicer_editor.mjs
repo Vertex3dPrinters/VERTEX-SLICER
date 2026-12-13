@@ -1,0 +1,26 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import * as THREE from 'three';
+import {STLExporter} from 'three/addons/exporters/STLExporter.js';
+import {STLLoader} from 'three/addons/loaders/STLLoader.js';
+import {arrangeObjects,dropToBed,objectBounds,placementError} from './slicer_editor.js';
+import {parseGcode} from './gcode_parser.js';
+import {upperBound} from './slicer_paths.js';
+const make=()=>new THREE.Mesh(new THREE.BoxGeometry(20,30,15));
+const a=make(),b=make();a.position.set(150,150,30);b.position.set(150,150,0);dropToBed(a);dropToBed(b);
+assert.ok(placementError([a,b]).includes('solapan'));arrangeObjects([a,b]);assert.equal(placementError([a,b]),'');
+assert.equal(objectBounds(a).min.z,0);assert.equal(objectBounds(b).min.z,0);
+a.rotation.x=Math.PI/2;a.scale.set(1.2,1.2,1.2);dropToBed(a);arrangeObjects([a,b]);assert.equal(placementError([a,b]),'');
+const group=new THREE.Group();group.add(a,b);group.updateMatrixWorld(true);
+const stl=new STLExporter().parse(group,{binary:true}),roundTrip=new STLLoader().parse(stl.buffer);roundTrip.computeBoundingBox();
+const expected=new THREE.Box3().setFromObject(group);assert.ok(roundTrip.boundingBox.min.distanceTo(expected.min)<.0001);assert.ok(roundTrip.boundingBox.max.distanceTo(expected.max)<.0001);
+a.position.x=-100;assert.ok(placementError([a]).includes('fuera'));a.position.x=150;
+const huge=new THREE.Mesh(new THREE.BoxGeometry(400,10,10)),before=a.position.toArray();assert.throws(()=>arrangeObjects([a,huge]));assert.deepEqual(a.position.toArray(),before,'Failed arrangement must not partially reposition objects');
+const real=parseGcode(fs.readFileSync(new URL('./manual/prueba-laminador.gcode',import.meta.url),'utf8'));
+assert.equal(real.layers[0].z,.2);assert.equal(real.layers.length,25,'Purge is not an extra print layer');assert.ok(real.groups.Perimeter);assert.ok(real.duration);assert.ok(real.moveCount>100);
+for(const g of Object.values(real.groups)){assert.equal(g.values.length,g.ends.length*8);assert.ok(g.values.every(Number.isFinite));for(let i=1;i<g.ends.length;i++)assert.ok(g.ends[i]>g.ends[i-1]);}
+const modal=parseGcode('G90\nM83\nG92 E0\n;LAYER_CHANGE\n;Z:0.2\nG1 X10 Z.2\n;TYPE:Perimeter\nG1 X20 E1 F600\nG92 E0\nM82\nG1 X30 E1\nG1 X40 E.5\nG91\nG1 X5 E1.5');
+assert.equal(modal.stats.Perimeter.filament,3);assert.ok(modal.groups.Travel);assert.equal(modal.groups.Perimeter.values.at(-5),45);
+const arcs=parseGcode('M83\nG1 X10 Z.2\n;LAYER_CHANGE\n;Z:0.2\n;TYPE:External perimeter\nG3 X0 Y10 I-10 J0 E1 F600');assert.ok(arcs.groups['External perimeter'].ends.length>10);assert.ok(Math.abs(arcs.stats['External perimeter'].filament-1)<.00001);
+assert.equal(upperBound(Uint32Array.from([2,4,8]),4),2);assert.equal(upperBound(Uint32Array.from([2,4,8]),1),0);
+console.log('Placement, collision bounds, atomic arrangement, transformed STL, real layers/roles, modal extrusion, arcs and preview range verified.');

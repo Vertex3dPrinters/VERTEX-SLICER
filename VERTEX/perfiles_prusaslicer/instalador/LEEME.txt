@@ -1,0 +1,76 @@
+VERTEX 3D PRINTERS - Visor, laminador nativo y perfiles (candidato)
+
+El programa incorpora el visor web completo en la pestaña Visor en vivo, con
+modelo 3D, pantalla LCD, controles y representación de lo extruido. La pestaña
+Perfiles mantiene el instalador. Laminar aloja PrusaSlicer nativo de Windows,
+con sus herramientas, vista previa y exportación SD originales. No usa Docker,
+Wine, Linux ni escritorio remoto. Detecta la instalación estándar de PrusaSlicer;
+para otra ubicación solicita seleccionar prusa-slicer.exe. Se inicia una instancia
+propia, sin tomar el proyecto abierto en otra ventana. Abrir en ventana devuelve
+el laminador a su ventana original. Al cerrar VERTEX, PrusaSlicer permanece abierto
+para conservar los proyectos sin guardar. PrusaSlicer comparte los perfiles del
+usuario: evita editar los mismos ajustes desde dos instancias a la vez.
+La integración de ventanas se ha comprobado con PrusaSlicer 2.9.6 en este equipo.
+Otros controladores gráficos o versiones pueden requerir Abrir en ventana.
+No se incluye ni se instala PrusaSlicer: debe estar instalado previamente. El EXE contiene el modelo, la web, Three.js,
+Python y pyserial. Si el servidor local ya existe, reutiliza su conexión; si
+no, extrae los recursos a LocalAppData/ VERTEX XL/desktop e inicia el servidor
+en 127.0.0.1:8765. Selecciona el USB antes de abrirlo si no estaba iniciado.
+Cerrar la ventana no apaga calentadores ni cierra el servidor USB, para no
+interrumpir una impresión. No se inicia una segunda conexión sobre el servicio.
+El puerto USB elegido solo se aplica al iniciar un servidor nuevo.
+Se requiere Windows x64 con .NET Framework 4.6.2+ y Microsoft Edge WebView2
+Runtime. El programa no descarga ni instala automáticamente este Runtime.
+Documentación: https://learn.microsoft.com/microsoft-edge/webview2/concepts/distribution
+
+1. Guarda tu proyecto y cierra PrusaSlicer.
+2. Abre VERTEX-XL.exe, entra en Perfiles, selecciona las boquillas y pulsa Instalar.
+3. Abre PrusaSlicer y elige la impresora VERTEX XL correspondiente.
+
+El EXE contiene los cuatro paquetes y los archivos de cama. No necesita Python,
+Internet ni permisos de administrador para su uso, con WebView2 ya instalado.
+No instala PrusaSlicer.
+Detecta la configuración del usuario, incluidas alpha/beta; si existen varias,
+elige la carpeta. Para --datadir/portable se puede seleccionar Otra.
+
+Compatibilidad: formato INI de PrusaSlicer, validación de laminado con 2.9.6.
+No se garantiza compatibilidad con todas las versiones antiguas o futuras.
+El instalador no depende de la ubicación de los ejecutables ni de la versión
+exacta, pero las opciones de perfil requieren un PrusaSlicer que las admita.
+No tocará configuraciones de otros usuarios ni instalaciones en macOS/Linux.
+
+Contenido: 300x300x430 mm; cama SVG y STL copiada a la configuración del usuario;
+20 perfiles de impresión, repartidos 4/8/5/3 entre 0.25/0.4/0.6/0.8 mm.
+XY nominal x1.72; primera capa 60 mm/s; giroide 5%; 2 perímetros;
+4 capas arriba y abajo; sin falda. Firmware VERTEX XL con base 100%.
+No modifica firmware ni parámetros físicos/calibración de la impresora.
+
+Filamentos: crea copias compatibles con XL de los perfiles locales de usuario
+y de los materiales seleccionados en PrusaSlicer.ini que estén disponibles en
+los paquetes vendor locales. Resuelve herencia. Conserva originales intactos.
+Se conservan propiedades de material; se eliminan filtros de otras impresoras
+y G-code de inicio/fin del filamento, que puede ser específico de otra máquina.
+Se conserva un caudal menor existente y se limita el máximo al perfil XL:
+PLA/otros 15 mm3/s; PETG 8/8/15/20 según boquilla. Estos máximos NO certifican
+el caudal físico de cada material/hotend. Temperaturas/cooling personalizados
+requieren validación del usuario. Se omiten diámetros distintos de 1.75 mm y
+se informa de herencias incompletas; no se descargan materiales faltantes.
+No replica cuentas, claves ni conexiones de impresoras físicas.
+
+Seguridad: PrusaSlicer debe estar cerrado. Solo sustituye ajustes de las XL
+seleccionadas; conserva otras impresoras y diámetros. No modifica PrusaSlicer.ini.
+Cada instalación guarda los originales en <config>/vertex-xl/backups/<fecha>.
+Si falla la escritura, revierte los cambios. Para deshacer manualmente, con el
+laminador cerrado: elimina las rutas indicadas en new-files.txt y repón el
+contenido de previous/ sobre la carpeta de configuración. La copia de
+PrusaSlicer.ini se conserva por diagnóstico y no necesita restauración.
+
+Antes de publicar: probar importación y laminado en las versiones de PrusaSlicer
+que se anuncien como soportadas y probar físicamente boquillas/materiales.
+El EXE todavía no tiene firma digital de editor. No publicado en GitHub.
+
+Fuentes y compilación: Installer.cs + build.ps1, desde el repositorio VERTEX.
+build.ps1 descarga dependencias oficiales fijadas, usa el compilador .NET de Windows y ejecuta pruebas en una carpeta
+temporal, sin alterar el PrusaSlicer real. Perfiles derivados de PrusaResearch
+(PrusaSlicer), licencia GPL; ver LICENSE y procedencia.json en el repositorio.
+Documentación de formato/perfiles: https://help.prusa3d.com/article/how-to-import-and-export-custom-profiles-in-prusaslicer_382766

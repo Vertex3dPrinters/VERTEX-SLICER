@@ -1,0 +1,8 @@
+{
+  "name": "vertex-xl-local-viewer",
+  "private": true,
+  "version": "0.1.0",
+  "dependencies": {
+    "three": "0.186.1"
+  }
+}
